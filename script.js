@@ -80,7 +80,7 @@ const UI = {
     heroK: "أهلًا بك في كلود",
     heroH: "استخدم Claude صح: قدراته وحدوده وبناء الوكلاء",
     heroP:
-      "لا تعرف الفرق؟ بين Claude Chat وClaude Code وCowork؟ نبدأ من الصفر: ما كل منتج، ومتى تختاره، ثم خمسة كورسات مركزة بدروس قصيرة ومباشرة — هدف واضح، شاشة مرسومة بمثال، وقرار واحد تختاره بنفسك. بلا حشو.",
+      "لا تعرف الفرق؟ بين Claude Chat وClaude Code وCowork؟ نبدأ من الصفر: ما كل منتج، ومتى تختاره، ثم خمسة كورسات مركزة بدروس قصيرة ومباشرة — هدف واضح، شاشة مرسومة بمثال، وقرار واحد تختاره بنفسك — مرحلة مرحلة، بلا حشو.",
     statCourses: "كورسات",
     statLessons: "درسًا",
     statLabs: "مختبرًا تفاعليًا",
@@ -194,6 +194,16 @@ const UI = {
     decideQ: "أمامك شاشتان للقرار نفسه. أيهما تختار؟",
     screen: "شاشة",
     drawnNote: "رسم توضيحي من صنع المنصة، ليس لقطة من منتج Anthropic.",
+    stage: "المرحلة",
+    stagePrev: "المرحلة السابقة",
+    stageNext: "المرحلة التالية",
+    stageGoal: "الهدف والمشهد",
+    stageScreen: "الشاشة المرسومة",
+    stagePoint: "النقطة",
+    stageFinish: "الإتمام",
+    stagePinNote: "هذه النقطة تقابل العلامة رقم",
+    stagePinNote2: "في الشاشة المرسومة.",
+    stageFinishHint: "وصلت إلى آخر مرحلة في هذا الدرس. أتممه هنا، ثم انتقل إلى الدرس التالي.",
   },
   en: {
     brandSub: "Learn Claude, deeply",
@@ -218,7 +228,7 @@ const UI = {
     heroK: "Welcome to Claude School",
     heroH: "Use Claude well: capabilities, limits, and building agents",
     heroP:
-      "Not sure how Claude Chat, Claude Code, and Cowork differ? We start from zero: what each product is and when to pick it, then five focused courses of short, direct lessons — a clear goal, a drawn screen as the example, and one decision you make yourself. No fluff.",
+      "Not sure how Claude Chat, Claude Code, and Cowork differ? We start from zero: what each product is and when to pick it, then five focused courses of short, direct lessons — a clear goal, a drawn screen as the example, and one decision you make yourself — one stage at a time, no fluff.",
     statCourses: "courses",
     statLessons: "lessons",
     statLabs: "interactive labs",
@@ -334,6 +344,16 @@ const UI = {
     decideQ: "Two screens, same decision. Which do you choose?",
     screen: "Screen",
     drawnNote: "An illustration drawn by this platform, not a screenshot of an Anthropic product.",
+    stage: "Stage",
+    stagePrev: "Previous stage",
+    stageNext: "Next stage",
+    stageGoal: "Goal & scene",
+    stageScreen: "The drawn screen",
+    stagePoint: "Point",
+    stageFinish: "Finish",
+    stagePinNote: "This point matches marker",
+    stagePinNote2: "on the drawn screen.",
+    stageFinishHint: "You reached the last stage of this lesson. Complete it here, then move to the next lesson.",
   },
 };
 
@@ -2790,6 +2810,9 @@ function renderQuiz(l, uid) {
 function quizPick(uid, i) {
   const st = QUIZSTATE[uid];
   st.sel = i;
+  st.mode = null;
+  const fb = document.getElementById(uid + "-fb");
+  if (fb) { fb.className = "feedback"; fb.innerHTML = ""; }
   st.q.opts.forEach(function (_, j) {
     const el = document.getElementById(uid + "-o" + j);
     if (el) el.classList.toggle("sel", j === i);
@@ -2812,6 +2835,7 @@ function quizCheck(uid) {
     return;
   }
   const ok = st.q.opts[st.sel].ok;
+  st.mode = "check";
   quizMark(uid);
   S.quiz[st.l.id] = ok;
   if (ok) delete S.mistakes[st.l.id];
@@ -2832,6 +2856,7 @@ function quizReveal(uid) {
   st.sel = st.q.opts.findIndex(function (o) {
     return o.ok;
   });
+  st.mode = "reveal";
   quizMark(uid);
   const fb = document.getElementById(uid + "-fb");
   fb.className = "feedback show ok";
@@ -2854,11 +2879,13 @@ let V = {
   query: "",
   practiceLesson: null,
   labCourse: null,
+  stage: 0,
+  stageKey: null,
 };
 function routeHash() {
   if (V.name === "course" && V.course) return "#/course/" + V.course;
   if (V.name === "lesson" && V.course)
-    return "#/lesson/" + V.course + "/" + V.lesson;
+    return "#/lesson/" + V.course + "/" + V.lesson + "/" + V.stage;
   return "#/" + V.name;
 }
 function toggleSide() {
@@ -2868,6 +2895,8 @@ function toggleSide() {
   if (b) b.setAttribute("aria-expanded", V.side ? "true" : "false");
 }
 function go(name, courseId, lessonIdx) {
+  /* دخول درس جديد يبدأ من مرحلته الأولى دائمًا */
+  if (name === "lesson") { V.stage = 0; V.stageKey = null; }
   V.side = false;
   document.body.classList.remove("side-open");
   V.name = name;
@@ -2891,7 +2920,11 @@ function applyHash() {
   ) {
     V.name = name;
     V.course = parts[1];
-    if (name === "lesson") V.lesson = Math.max(0, parseInt(parts[2], 10) || 0);
+    if (name === "lesson") {
+      V.lesson = Math.max(0, parseInt(parts[2], 10) || 0);
+      V.stage = Math.max(0, parseInt(parts[3], 10) || 0);
+      V.stageKey = V.course + "/" + V.lesson;
+    }
   } else {
     V.name = "home";
   }
@@ -3703,14 +3736,57 @@ function drawnScreen(c, l) {
     '<div class="sidepanel"><b>Claude in Chrome</b><span>✓ ' + (ar ? "قرأت الصفحة" : "Read the page") + '</span><span>⏸ ' + (ar ? "بانتظار موافقتك" : "Waiting for your approval") + '</span><span class="pin">2</span>' +
     '<div class="approve"><span class="ap-btn ap-ok">' + (ar ? "اسمح مرة" : "Allow once") + '</span><span class="ap-btn ap-no">' + (ar ? "ارفض" : "Deny") + '</span><span class="pin">3</span></div></div></div></div>';
 }
-function lessonVisual(c, l, cl) {
-  return '<section class="visual"><div class="p-kicker">' + I.flask + " " + t("example") + '</div>' +
-    '<p class="scene"><b>' + t("scene") + ":</b> " + esc(sceneFor(c, l)) + "</p>" +
-    drawnScreen(c, l) +
-    '<ol class="pins">' + cl.map(function (x, i) {
-      return '<li><span class="pin">' + (i + 1) + "</span><span>" + esc(x) + "</span></li>";
-    }).join("") + "</ol>" +
-    '<p class="drawn-note">' + t("drawnNote") + "</p></section>";
+/* مراحل الدرس: مرحلة واحدة ظاهرة في كل مرة، من محتوى الدرس نفسه */
+function stageClauses(l) {
+  const cl = clauses(l);
+  if (cl.length <= 3) return cl;
+  /* بعض النقاط الإنجليزية فيها فواصل إضافية؛ تُجمع في النقطة الأخيرة
+     حتى تبقى ثلاث نقاط تقابل علامات الشاشة 1–3 */
+  return [cl[0], cl[1], cl.slice(2).join("; ")];
+}
+function lessonStages(c, l) {
+  const pts = stageClauses(l);
+  const stages = [
+    { kind: "goal", label: t("stageGoal") },
+    { kind: "screen", label: t("stageScreen") },
+  ];
+  pts.forEach(function (x, i) {
+    stages.push({ kind: "point", label: t("stagePoint") + " " + (i + 1), text: x, pin: i + 1 });
+  });
+  stages.push({ kind: "decide", label: t("decide") });
+  stages.push({ kind: "finish", label: t("stageFinish") });
+  return stages;
+}
+function stageGo(n) {
+  V.stage = Math.max(0, n);
+  const h = routeHash();
+  if (location.hash !== h) location.hash = h;
+  window.scrollTo({ top: 0 });
+  rerender();
+}
+function stageNav(stages) {
+  const cur = V.stage, total = stages.length;
+  const pct = Math.round(((cur + 1) / total) * 100);
+  return '<div class="stage-progress" data-stage-progress="' + (cur + 1) + "/" + total + '">' +
+    '<div class="stage-meta"><b>' + t("stage") + " " + (cur + 1) + " " + t("of") + " " + total + '</b>' +
+    '<span>' + esc(stages[cur].label) + '</span></div>' +
+    '<div class="stage-bar" role="progressbar" aria-valuemin="1" aria-valuemax="' + total +
+    '" aria-valuenow="' + (cur + 1) + '" aria-label="' + esc(t("stage") + " " + (cur + 1) + " " + t("of") + " " + total) +
+    '"><i style="width:' + pct + '%"></i></div>' +
+    '<div class="stage-segs">' + stages.map(function (st, i) {
+      return '<button type="button" class="stage-seg' + (i === cur ? " on" : i < cur ? " done-seg" : "") +
+        '" onclick="stageGo(' + i + ')" aria-label="' + esc(t("stage") + " " + (i + 1) + ": " + st.label) + '"' +
+        (i === cur ? ' aria-current="step"' : "") + '><span>' + (i + 1) + "</span>" + esc(st.label) + "</button>";
+    }).join("") + "</div></div>";
+}
+function stageFootNav(stages) {
+  const cur = V.stage, total = stages.length;
+  return '<nav class="stage-nav" aria-label="' + esc(t("stage")) + '">' +
+    '<button type="button" class="btn ghost" data-stage-prev onclick="stageGo(' + (cur - 1) + ')"' +
+    (cur === 0 ? " disabled" : "") + ">" + t("stagePrev") + "</button>" +
+    '<span class="stage-count">' + (cur + 1) + " / " + total + "</span>" +
+    '<button type="button" class="btn" data-stage-next onclick="stageGo(' + (cur + 1) + ')"' +
+    (cur >= total - 1 ? " disabled" : "") + ">" + t("stageNext") + "</button></nav>";
 }
 /* مهمة الدرس الوحيدة: قرار بين شاشتين، داخل الموقع مع تغذية راجعة وإظهار إجابة */
 function decisionFor(l) {
@@ -3731,24 +3807,38 @@ function decisionFor(l) {
 }
 function renderDecision(l, uid) {
   const q = decisionFor(l);
-  QUIZSTATE[uid] = { l: l, q: q, sel: -1 };
+  const prev = QUIZSTATE[uid];
+  const keep = prev && prev.l && prev.l.id === l.id ? prev : null;
+  const st = { l: l, q: q, sel: keep ? keep.sel : -1, mode: keep ? keep.mode : null };
+  QUIZSTATE[uid] = st;
+  const fbHtml = !st.mode ? "" :
+    "<b>" + (st.mode === "reveal" ? t("showAns") : (q.opts[st.sel] && q.opts[st.sel].ok ? t("correct") : t("wrong"))) +
+    '</b><b style="display:inline">' + t("why") + "</b> " + esc(q.why);
+  const fbCls = !st.mode ? "feedback" :
+    "feedback show " + (st.mode === "reveal" || (q.opts[st.sel] && q.opts[st.sel].ok) ? "ok" : "no");
   return '<section class="panel"><div class="p-kicker">' + I.target + " " + t("decide") + " — " + t("task") + "</div>" +
     '<p class="q">' + esc(q.q) + '</p><div class="decide-grid">' +
     q.opts.map(function (o, i) {
-      return '<button class="opt screen-opt" id="' + uid + "-o" + i + '" onclick="quizPick(\'' + uid + "'," + i + ')">' +
+      const cls = st.mode ? (o.ok ? " right" : i === st.sel ? " wrong" : "") : (i === st.sel ? " sel" : "");
+      return '<button class="opt screen-opt' + cls + '" id="' + uid + "-o" + i + '" onclick="quizPick(\'' + uid + "'," + i + ')">' +
         '<span class="screen-bar"><span class="win-dots"><i></i><i></i><i></i></span><b>' + t("screen") + " " + (S.lang === "ar" ? "أب"[i] : "AB"[i]) + "</b></span>" +
         "<span>" + esc(o.text) + "</span></button>";
     }).join("") + "</div>" +
     '<div class="panel-actions"><button class="btn sm" onclick="quizCheck(\'' + uid + '\')">' + t("check") + "</button>" +
     '<button class="btn sm ghost" onclick="quizReveal(\'' + uid + '\')">' + t("showAns") + "</button></div>" +
-    '<div class="feedback" id="' + uid + '-fb"></div></section>';
+    '<div class="' + fbCls + '" id="' + uid + '-fb">' + fbHtml + "</div></section>";
 }
 
 function viewLesson(c, idx) {
   const l = c.lessons[idx],
-    cl = clauses(l),
     L = S.lang;
   const done = !!S.done[l.id];
+  const key = c.id + "/" + idx;
+  if (V.stageKey !== key) { V.stageKey = key; V.stage = 0; }
+  const stages = lessonStages(c, l);
+  if (V.stage > stages.length - 1) V.stage = stages.length - 1;
+  if (V.stage < 0) V.stage = 0;
+  const st = stages[V.stage];
   const outcome = l.project
     ? (L === "ar"
         ? "سوف تستطيع أن تبدأ «" + l.ar + "» بخطوة أولى صغيرة، وأن تراجع نتيجتها قبل الخطوة التالية."
@@ -3756,81 +3846,53 @@ function viewLesson(c, idx) {
     : (L === "ar"
         ? "سوف تستطيع أن تطبّق «" + l.ar + "» على مهمة صغيرة واحدة، وأن تتحقق من النتيجة قبل اعتمادها."
         : "You will be able to apply “" + l.en + "” to one small task and check the result before relying on it.");
+  let body = "";
+  if (st.kind === "goal") {
+    body = '<section class="stage-card"><div class="p-kicker">' + I.target + " " + t("goal") + "</div>" +
+      '<p class="stage-lead">' + esc(outcome) + "</p>" +
+      '<p class="scene"><b>' + t("scene") + ":</b> " + esc(sceneFor(c, l)) + "</p></section>";
+  } else if (st.kind === "screen") {
+    body = '<section class="visual stage-visual"><div class="p-kicker">' + I.flask + " " + t("example") + "</div>" +
+      drawnScreen(c, l) +
+      '<p class="drawn-note">' + t("drawnNote") + "</p></section>";
+  } else if (st.kind === "point") {
+    body = '<section class="stage-card point-card"><div class="p-kicker"><span class="pin">' + st.pin + "</span> " +
+      t("stagePoint") + " " + st.pin + "</div>" +
+      '<p class="stage-lead">' + esc(st.text) + "</p>" +
+      '<p class="stage-note">' + t("stagePinNote") + " " + st.pin + " " + t("stagePinNote2") + "</p></section>";
+  } else if (st.kind === "decide") {
+    body = renderDecision(l, "q-" + l.id);
+  } else {
+    body = '<section class="stage-card"><div class="p-kicker">' + I.check + " " + t("stageFinish") + "</div>" +
+      '<p class="stage-lead">' + t("stageFinishHint") + "</p>" +
+      '<div class="complete-bar stage-complete">' +
+      (done
+        ? '<button class="btn ghost" onclick="toggleDone(\'' + c.id + "'," + idx + ',false)">' + t("undoDone") +
+          '</button><span style="color:var(--sage);font-weight:700">' + t("markedDone") + "</span>"
+        : '<button class="btn" onclick="toggleDone(\'' + c.id + "'," + idx + ',true)">' + t("markDone") + "</button>") +
+      '<span style="flex:1"></span>' +
+      (idx > 0
+        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx - 1) + ')\">' + t("prev") + "</button>"
+        : "") +
+      (idx < c.lessons.length - 1
+        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx + 1) + ')\">' + t("next") + "</button>"
+        : "<button class=\"btn ghost sm\" onclick=\"go('course','" + c.id + '\')\">' + esc(cTitle(c)) + "</button>") +
+      "</div></section>";
+  }
   let h =
-    '<div class="crumb"><button onclick="go(\'library\')">' +
-    t("backLib") +
-    "</button><span>/</span>" +
-    "<button onclick=\"go('course','" +
-    c.id +
-    "')\">" +
-    esc(cTitle(c)) +
-    "</button><span>/</span><span>" +
-    esc(L === "ar" ? l.unit.ar : l.unit.en) +
-    "</span></div>" +
-    '<div class="lesson-head"><span class="tag' +
-    (l.project ? "" : " lab") +
-    '">' +
-    (l.project ? t("project") : t("unit") + " " + (l.unitIdx + 1)) +
-    " · " +
-    (idx + 1) +
-    "/" +
-    c.lessons.length +
-    " · " +
-    l.mins +
-    " " +
-    t("min") +
-    "</span>" +
-    "<h1>" +
-    esc(lTitle(l)) +
-    '</h1><div class="en-name">' +
-    esc(lAlt(l)) +
-    '</div><p class="outcome">' + esc(outcome) + "</p></div>" +
-    lessonVisual(c, l, cl) +
-    renderDecision(l, "q-" + l.id) +
-    '<div class="complete-bar">' +
-    (done
-      ? '<button class="btn ghost" onclick="toggleDone(\'' +
-        c.id +
-        "'," +
-        idx +
-        ',false)">' +
-        t("undoDone") +
-        '</button><span style="color:var(--sage);font-weight:700">' +
-        t("markedDone") +
-        "</span>"
-      : '<button class="btn" onclick="toggleDone(\'' +
-        c.id +
-        "'," +
-        idx +
-        ',true)">' +
-        t("markDone") +
-        "</button>") +
-    '<span style="flex:1"></span>' +
-    (idx > 0
-      ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" +
-        c.id +
-        "'," +
-        (idx - 1) +
-        ')\">' +
-        t("prev") +
-        "</button>"
-      : "") +
-    (idx < c.lessons.length - 1
-      ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" +
-        c.id +
-        "'," +
-        (idx + 1) +
-        ')\">' +
-        t("next") +
-        "</button>"
-      : "<button class=\"btn ghost sm\" onclick=\"go('course','" +
-        c.id +
-        "')\">" +
-        esc(cTitle(c)) +
-        "</button>") +
-    "</div>";
+    '<div class="crumb"><button onclick="go(\'library\')">' + t("backLib") + "</button><span>/</span>" +
+    "<button onclick=\"go('course','" + c.id + "')\">" + esc(cTitle(c)) + "</button><span>/</span><span>" +
+    esc(L === "ar" ? l.unit.ar : l.unit.en) + "</span></div>" +
+    '<div class="lesson-head"><span class="tag' + (l.project ? "" : " lab") + '">' +
+    (l.project ? t("project") : t("unit") + " " + (l.unitIdx + 1)) + " · " + (idx + 1) + "/" + c.lessons.length +
+    " · " + l.mins + " " + t("min") + "</span>" +
+    "<h1>" + esc(lTitle(l)) + '</h1><div class="en-name">' + esc(lAlt(l)) + "</div></div>" +
+    stageNav(stages) +
+    '<div class="stage-body" data-stage="' + V.stage + '" data-stage-kind="' + st.kind + '">' + body + "</div>" +
+    stageFootNav(stages);
   return h;
 }
+
 function copyText(btn) {
   const txt = btn.getAttribute("data-text");
   function done() {

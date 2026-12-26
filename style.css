@@ -1777,3 +1777,42 @@ body.side-open #sidebar { display: flex; }
   .cow-side, .layers, .sidepanel { flex-basis: 42%; }
   .bubble { max-width: 92%; }
 }
+
+/* ===== مراحل الدرس: مرحلة واحدة في كل مرة ===== */
+.stage-progress { max-width: 860px; margin: 18px 0 6px; }
+.stage-meta { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; }
+.stage-meta b { color: var(--clay-ink); }
+.stage-meta span { color: var(--ink2); font-size: 14px; }
+.stage-bar { height: 9px; border-radius: 99px; background: var(--bg2); border: 1px solid var(--line); overflow: hidden; }
+.stage-bar i { display: block; height: 100%; background: var(--clay); border-radius: 99px; transition: width .25s ease; }
+.stage-segs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.stage-seg { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 6px 11px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink2);
+  font-size: 13px; font-weight: 600; }
+.stage-seg span { display: inline-flex; align-items: center; justify-content: center; width: 19px; height: 19px;
+  border-radius: 50%; background: var(--bg2); color: var(--ink2); font-size: 11.5px; font-family: var(--mono); }
+.stage-seg:hover { border-color: var(--clay); }
+.stage-seg.done-seg { color: var(--ink); }
+.stage-seg.done-seg span { background: var(--sage-soft); color: var(--sage); }
+.stage-seg.on { background: var(--clay-soft); border-color: var(--clay); color: var(--ink); }
+.stage-seg.on span { background: var(--clay); color: #fff; }
+.stage-body { max-width: 860px; min-height: 220px; }
+.stage-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r);
+  padding: 24px; margin: 16px 0; box-shadow: var(--shadow); max-width: 780px; }
+.stage-card .p-kicker { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--clay-ink); font-size: 13.5px; }
+.stage-card .p-kicker svg { width: 18px; height: 18px; }
+.stage-lead { font-size: clamp(18px, 2.6vw, 22px); line-height: 1.75; margin: 14px 0 0; }
+.point-card .stage-lead { font-weight: 600; }
+.stage-note { color: var(--ink2); font-size: 14px; margin: 14px 0 0; }
+.stage-visual { margin: 16px 0; }
+.stage-complete { margin: 10px 0 0; }
+.stage-nav { display: flex; align-items: center; gap: 12px; max-width: 860px; margin: 20px 0 30px;
+  border-top: 1px solid var(--line); padding-top: 18px; }
+.stage-nav .btn { min-height: 46px; }
+.stage-nav .btn:disabled { opacity: .45; cursor: default; }
+.stage-count { flex: 1; text-align: center; color: var(--ink2); font-family: var(--mono); font-size: 14px; }
+@media (max-width: 640px) {
+  .stage-card { padding: 18px 16px; }
+  .stage-seg { font-size: 12.5px; padding: 5px 9px; }
+  .stage-nav .btn { flex: 1 1 auto; justify-content: center; }
+}
