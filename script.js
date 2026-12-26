@@ -3783,10 +3783,10 @@ function stageFootNav(stages) {
   const cur = V.stage, total = stages.length;
   return '<nav class="stage-nav" aria-label="' + esc(t("stage")) + '">' +
     '<button type="button" class="btn ghost" data-stage-prev onclick="stageGo(' + (cur - 1) + ')"' +
-    (cur === 0 ? " disabled" : "") + ">" + t("stagePrev") + "</button>" +
+    (cur === 0 ? " disabled" : "") + ">" + (S.lang === "ar" ? "→ " : "← ") + t("stagePrev") + "</button>" +
     '<span class="stage-count">' + (cur + 1) + " / " + total + "</span>" +
     '<button type="button" class="btn" data-stage-next onclick="stageGo(' + (cur + 1) + ')"' +
-    (cur >= total - 1 ? " disabled" : "") + ">" + t("stageNext") + "</button></nav>";
+    (cur >= total - 1 ? " disabled" : "") + ">" + t("stageNext") + (S.lang === "ar" ? " ←" : " →") + "</button></nav>";
 }
 /* مهمة الدرس الوحيدة: قرار بين شاشتين، داخل الموقع مع تغذية راجعة وإظهار إجابة */
 function decisionFor(l) {
@@ -3872,10 +3872,10 @@ function viewLesson(c, idx) {
         : '<button class="btn" onclick="toggleDone(\'' + c.id + "'," + idx + ',true)">' + t("markDone") + "</button>") +
       '<span style="flex:1"></span>' +
       (idx > 0
-        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx - 1) + ')\">' + t("prev") + "</button>"
+        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx - 1) + ')\">' + (S.lang === "ar" ? "→ " : "← ") + t("prev") + "</button>"
         : "") +
       (idx < c.lessons.length - 1
-        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx + 1) + ')\">' + t("next") + "</button>"
+        ? "<button class=\"btn ghost sm\" onclick=\"go('lesson','" + c.id + "'," + (idx + 1) + ')\">' + t("next") + (S.lang === "ar" ? " ←" : " →") + "</button>"
         : "<button class=\"btn ghost sm\" onclick=\"go('course','" + c.id + '\')\">' + esc(cTitle(c)) + "</button>") +
       "</div></section>";
   }
