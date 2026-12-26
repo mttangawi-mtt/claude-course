@@ -18,7 +18,8 @@
    ============================================================ */
 /* ---------- أيقونات SVG ---------- */
 const I = {
-  mark: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5c.7 3.4 1.6 5.9 3 7.9 2-1.4 4.5-2.3 7.5-3-2.6 2.3-4.3 4.4-5.6 6.6 1.3 2.2 3 4.3 5.6 6.5-3-.7-5.5-1.6-7.5-3-1.4 2-2.3 4.5-3 7.9-.7-3.4-1.6-5.9-3-7.9-2 1.4-4.5 2.3-7.5 3 2.6-2.2 4.3-4.3 5.6-6.5C3.8 10.8 2.1 8.7-.5 6.4c3 .7 5.5 1.6 7.5 3 1.4-2 2.3-4.5 3-7.9Z" transform="translate(0,-1) scale(.96)"/></svg>',
+  mark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-1.8-1.4-4-2-7-2v14c3 0 5.2.6 7 2 1.8-1.4 4-2 7-2V4c-3 0-5.2.6-7 2Z"/><path d="M12 6v14"/></svg>',
+  menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>',
   book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
   flask:
@@ -79,7 +80,7 @@ const UI = {
     heroK: "أهلًا بك في كلود",
     heroH: "استخدم Claude صح: قدراته وحدوده وبناء الوكلاء",
     heroP:
-      "ما تعرف الفرق بين Claude Chat وClaude Code وCowork؟ نبدأ من الصفر: ما كل منتج، ومتى تختاره، ثم خمسة كورسات مركزة بدروس قصيرة ومباشرة — فكرة، مثال عملي، تجربة، وتنبيه لحدّ مهم. بلا حشو.",
+      "لا تعرف الفرق؟ بين Claude Chat وClaude Code وCowork؟ نبدأ من الصفر: ما كل منتج، ومتى تختاره، ثم خمسة كورسات مركزة بدروس قصيرة ومباشرة — هدف واضح، شاشة مرسومة بمثال، وقرار واحد تختاره بنفسك. بلا حشو.",
     statCourses: "كورسات",
     statLessons: "درسًا",
     statLabs: "مختبرًا تفاعليًا",
@@ -156,24 +157,24 @@ const UI = {
     score: "النتيجة",
     yourTurn: "دورك الآن",
     placeholderName: "مثال: محمد عنقاوي",
-    canH: "وش يقدر يسوي؟",
-    cantH: "وش ما يقدر؟",
+    canH: "ما الذي يستطيع فعله؟",
+    cantH: "ما الذي لا يستطيع فعله؟",
     pickH: "أي كلود تختار؟",
-    pickP: "نفس النموذج، أسطح مختلفة. اختر حسب مكان المهمة.",
+    pickP: "عائلة نماذج واحدة، وأسطح وصلاحيات مختلفة. اختر حسب مكان المهمة وما تسمح له بلمسه. تنبيه: Chat وCowork يندمجان تدريجيًا في تجربة موحدة، فقد لا ترى زرًا منفصلًا لكل منهما.",
     useL: "استخدمه لـ",
     limitL: "حدّه",
-    agentH: "كيف تسوي وكيل؟",
+    agentH: "كيف تبني وكيلًا؟",
     agentP:
       "الوكيل = نموذج + أدوات + تعليمات + صلاحيات، يعمل في حلقة حتى ينجز الهدف. خمس خطوات، وكل خطوة درس جاهز:",
     agentProject: "المشروع: وكيل بأدوات",
-    canLabel: "يقدر",
-    cantLabel: "ما يقدر / انتبه",
+    canLabel: "يستطيع",
+    cantLabel: "لا يستطيع / انتبه",
     tplH: "قوالب جاهزة للنسخ",
     tplP: "أدوات المحترف: انسخ القالب، عبّئ الفراغات، وعدّله على مهمتك.",
     showTpl: "عرض القالب",
     whatH: "أولًا: ما هو كلود أصلًا؟",
     whatP:
-      "كلود عقل ذكاء اصطناعي واحد من شركة Anthropic، لكنه يصلك في خمسة أماكن مختلفة. الفرق بينها ليس الذكاء، بل: أين يجلس؟ وإيش يقدر يلمس وينفّذ بنفسه؟",
+      "كلود عائلة نماذج من Anthropic تصلك في خمسة أسطح مختلفة، وقد يختلف النموذج المتاح من سطح وخطة لآخرين. الفرق العملي: أين يعمل؟ وما الأدوات والصلاحيات التي تعطيه إياها؟ وكلما زادت صلاحياته زادت مسؤوليتك في المراجعة.",
     analogyL: "تشبيه سريع",
     whereL: "أين يعمل؟",
     exampleL: "مثال",
@@ -183,8 +184,16 @@ const UI = {
     vsH: "الفرق الأشهر: Claude Chat مقابل Claude Code",
     vsP: "نفس الطلب، نتيجتين مختلفتين تمامًا. تخيّل عندك موقع وفيه زر ما يشتغل:",
     glossH: "مصطلحات تسمعها كثيرًا — بلا خوف",
-    glossP: "عشرة مصطلحات لو فهمتها، صار كلام المتخصصين عن كلود مفهومًا لك.",
+    glossP: "مصطلحات تسمعها من المختصين، مشروحة بلغة بسيطة.",
     plainH: "ببساطة، ما هذا؟",
+    menu: "القائمة",
+    closeMenu: "إغلاق القائمة",
+    outcome: "سوف تستطيع",
+    scene: "المشهد",
+    decide: "قرار واحد",
+    decideQ: "أمامك شاشتان للقرار نفسه. أيهما تختار؟",
+    screen: "شاشة",
+    drawnNote: "رسم توضيحي من صنع المنصة، ليس لقطة من منتج Anthropic.",
   },
   en: {
     brandSub: "Learn Claude, deeply",
@@ -209,7 +218,7 @@ const UI = {
     heroK: "Welcome to Claude School",
     heroH: "Use Claude well: capabilities, limits, and building agents",
     heroP:
-      "Not sure how Claude Chat, Claude Code, and Cowork differ? We start from zero: what each product is and when to pick it, then five focused courses of short, direct lessons — the idea, a practical example, a try-it task, and one key limit. No fluff.",
+      "Not sure how Claude Chat, Claude Code, and Cowork differ? We start from zero: what each product is and when to pick it, then five focused courses of short, direct lessons — a clear goal, a drawn screen as the example, and one decision you make yourself. No fluff.",
     statCourses: "courses",
     statLessons: "lessons",
     statLabs: "interactive labs",
@@ -290,7 +299,7 @@ const UI = {
     canH: "What can it do?",
     cantH: "What can it not do?",
     pickH: "Which Claude do you pick?",
-    pickP: "Same model, different surfaces. Choose by where the task lives.",
+    pickP: "One model family, different surfaces and permissions. Choose by where the task lives and what you let it touch. Note: Chat and Cowork are gradually merging into one unified experience, so you may not see a separate button for each.",
     useL: "Use it for",
     limitL: "Its limit",
     agentH: "How do you build an agent?",
@@ -304,7 +313,7 @@ const UI = {
     showTpl: "Show template",
     whatH: "First: what is Claude, exactly?",
     whatP:
-      "Claude is one AI brain from Anthropic, but it reaches you in five different places. The difference is not intelligence — it is where it sits, and what it can touch and execute itself.",
+      "Claude is a family of Anthropic models reaching you through five surfaces, and the available model can differ by surface and plan. The practical difference: where does it run, and which tools and permissions do you grant it? More permission means more review responsibility for you.",
     analogyL: "Quick analogy",
     whereL: "Where it works",
     exampleL: "Example",
@@ -317,6 +326,14 @@ const UI = {
     glossP:
       "Understand these ten terms and specialist talk about Claude becomes readable.",
     plainH: "In plain words, what is this?",
+    menu: "Menu",
+    closeMenu: "Close menu",
+    outcome: "You will be able to",
+    scene: "The scene",
+    decide: "One decision",
+    decideQ: "Two screens, same decision. Which do you choose?",
+    screen: "Screen",
+    drawnNote: "An illustration drawn by this platform, not a screenshot of an Anthropic product.",
   },
 };
 
@@ -330,7 +347,7 @@ const COURSES = [
     color: "var(--clay-soft)",
     ink: "var(--clay-ink)",
     level: "beg",
-    hours: 14,
+    hours: 8,
     ar: "كلود شات",
     en: "Claude Chat",
     descAr:
@@ -342,12 +359,12 @@ const COURSES = [
         ar: "تشريح البرومبت",
         en: "Anatomy of a Prompt",
         lessons: [
-          "ما الذي يفعله Claude فعلًا؟|What Claude Actually Does|Claude نموذج لغوي يتنبأ بالنص الأنسب للسياق لا قاعدة بيانات تبحث فيها؛ جودة الإخراج تتبع جودة السياق الذي تعطيه؛ عامله كزميل ذكي جديد لا يعرف عنك شيئًا بعد|A language model predicts the most fitting text for the context, it is not a database you query; output quality follows the context you provide; treat it like a smart new colleague who knows nothing about you yet",
+          "ما الذي يفعله Claude فعلًا؟|What Claude Actually Does|Claude نموذج لغوي متعدد الوسائط: يفهم النص والصور ويولّد نصًا، وبأدوات كالبحث والموصلات وتنفيذ الكود يمتد فعله؛ ليس قاعدة بيانات ولا محرك بحث بذاته، وقد يخطئ بثقة؛ جودة الإخراج تتبع جودة السياق والصلاحيات التي تعطيه|A multimodal language model: it understands text and images and generates text, and tools such as search, connectors, and code execution extend what it can do; it is not a database or a search engine by itself and can err confidently; output quality follows the context and permissions you give it",
           "مكونات البرومبت القوي|The Parts of a Strong Prompt|الدور يضبط زاوية النظر والمفردات؛ المهمة والسياق والقيود تمنع التخمين؛ صيغة الإخراج المطلوبة تختصر جولات التعديل|The role sets viewpoint and vocabulary; task, context, and constraints prevent guessing; specifying the output format saves revision rounds",
           "السياق: الوقود الحقيقي|Context: The Real Fuel|اذكر الجمهور والهدف والخلفية قبل الطلب؛ الأمثلة القليلة الجيدة تعلّم النموذج ذوقك أسرع من الشرح؛ احذف ما لا يغيّر القرار حتى لا يضيع التركيز|State audience, goal, and background before the request; a few good examples teach your taste faster than explanations; remove anything that would not change the decision",
           "طلب الصيغة التي تريدها|Asking for the Format You Want|جدول للمقارنة وقائمة للخطوات ونص حر للسرد؛ حدّد الطول والنبرة ومستوى التفصيل صراحة؛ اطلب بنية ثابتة إن كنت ستكرر المهمة|Tables for comparison, lists for steps, prose for narrative; state length, tone, and detail level explicitly; request a fixed structure for recurring tasks",
           "التكرار والحوار بدل البرومبت الواحد|Iterating Instead of One-Shot Prompting|المسودة الأولى مادة خام للتحسين لا نتيجة نهائية؛ عدّل عنصرًا واحدًا في كل جولة لتعرف أثره؛ اطلب نقدًا ذاتيًا قبل أن تطلب إعادة الكتابة|The first draft is raw material, not a final result; change one element per round so you can see its effect; ask for self-critique before asking for a rewrite",
-          "أخطاء المبتدئين الخمسة|Five Beginner Mistakes|الطلب الغامض ينتج إجابة عامة؛ سؤالان في رسالة واحدة يشتتان الإجابة؛ قبول أول إخراج دون مراجعة يراكم الأخطاء|Vague requests produce generic answers; two questions in one message split the answer; accepting the first output unreviewed compounds errors",
+          "أخطاء المبتدئين الشائعة|Common Beginner Mistakes|الطلب الغامض ينتج إجابة عامة، وأسئلة كثيرة في رسالة واحدة تشتتها؛ قبول أول إخراج دون مراجعة يراكم الأخطاء؛ إعادة الطلب حرفيًا لا تصحح المسار: غيّر عنصرًا واذكر ما لم يعجبك|Vague requests produce generic answers and many questions in one message scatter them; accepting the first output unreviewed compounds errors; repeating a request verbatim does not correct course: change one element and say what failed",
         ],
       },
       {
@@ -358,8 +375,8 @@ const COURSES = [
           "تلخيص ذكي بثلاثة مستويات|Smart Summaries at Three Levels|ملخص تنفيذي في سطرين للقرار السريع؛ ملخص مفصّل بالنقاط والحجج؛ أسئلة مفتوحة تركها النص بلا إجابة|An executive summary in two lines for fast decisions; a detailed summary with points and arguments; open questions the text left unanswered",
           "الصور ولقطات الشاشة|Images and Screenshots|Claude يقرأ الصور ويصفها ويستخرج نصها؛ لقطة شاشة للخطأ أسرع من وصفه؛ اسأل عن عناصر محددة داخل الصورة لا وصفًا عامًا|Claude reads images, describes them, and extracts their text; a screenshot of an error beats describing it; ask about specific elements inside the image, not a generic description",
           "الجداول والبيانات|Tables and Data|الصق البيانات واطلب تنظيفها وتوحيد صيغها؛ اطلب حسابات مع إظهار خطواتها للتحقق؛ حوّل النتائج إلى رسم أو جدول جاهز للنسخ|Paste data and ask for cleaning and format unification; request calculations with visible steps so you can verify; turn results into a chart or a copy-ready table",
-          "المستندات الطويلة ونافذة السياق|Long Documents and the Context Window|نافذة السياق ذاكرة المحادثة المؤقتة ولها حد؛ قسّم المستند الضخم إلى أجزاء بهدف لكل جزء؛ لخّص كل جزء ثم ادمج الملخصات|The context window is the conversation temporary memory and it has a limit; split a huge document into parts with a goal for each; summarize each part, then merge the summaries",
-          "إنشاء ملفات ومخرجات جاهزة|Creating Ready-to-Use Outputs|اطلب مستندًا منظمًا بعناوين بدل نص متدفق؛ حدّد الجمهور والغرض قبل توليد العرض أو التقرير؛ راجع الأرقام والأسماء قبل اعتماد أي ملف|Ask for a structured document with headings, not flowing text; define audience and purpose before generating a deck or report; verify numbers and names before adopting any file",
+          "المستندات الطويلة ونافذة السياق|Long Documents and the Context Window|نافذة السياق حدّ لما يراه النموذج في الجلسة، وقد تُلخَّص المحادثة الطويلة تلقائيًا فتضيع تفاصيل؛ ضع الحقائق الثابتة في مشروع أو ملف بدل الاعتماد على ذاكرة المحادثة؛ قسّم المستند الضخم لأجزاء بهدف لكل جزء ثم ادمج النتائج|The context window limits what the model sees in a session, and long chats may be compacted, losing detail; keep stable facts in a Project or file instead of relying on chat memory; split a huge document into parts with a goal each, then merge",
+          "إنشاء ملفات ومخرجات جاهزة|Creating Ready-to-Use Outputs|بقدرة تنفيذ الكود وإنشاء الملفات يبني Claude مستندات وجداول وعروضًا وPDF قابلة للتنزيل، وArtifacts تفاعلية داخل المحادثة؛ اطلب صيغًا ومعادلات حقيقية لا قيمًا جامدة في الجداول؛ افتح الملف وراجع الأرقام والصيغ والتنسيق قبل اعتماده|With code execution and file creation, Claude builds downloadable documents, spreadsheets, decks, and PDFs, plus interactive Artifacts in chat; ask for real formulas, not frozen values, in spreadsheets; open the file and check numbers, formulas, and formatting before adopting it",
         ],
       },
       {
@@ -383,7 +400,7 @@ const COURSES = [
           "التحقق من المراجع والأرقام|Verifying References and Numbers|افتح المصدر بنفسك قبل الاستشهاد به؛ تحقق من التاريخ والوحدة وسياق الرقم؛ اطلب من Claude أن يميز بين المؤكد والمحتمل|Open the source yourself before citing it; check the date, unit, and context of every number; ask Claude to separate the certain from the probable",
           "تلخيص مصادر متعارضة|Summarizing Conflicting Sources|اعرض الخلاف كما هو بدل تسويته قسرًا؛ حدّد أين يتفق المصدرون وأين يختلفون ولماذا؛ الوزن يكون لقوة الدليل لا لعدد الأصوات|Present disagreement as it is instead of forcing a settlement; pinpoint where sources agree, where they differ, and why; weight goes to evidence strength, not vote count",
           "التعلم مع Claude كمعلّم|Learning with Claude as a Tutor|اطلب شرحًا بمثال من حياتك ثم اختبارًا قصيرًا؛ قل «لا تعطني الإجابة، أعطني تلميحًا» عند التدرب؛ أعد شرح الفكرة بكلماتك واطلب تصحيح الفهم|Ask for an explanation with an example from your life, then a short quiz; say “hint, not answer” while practicing; re-explain the idea in your words and ask for correction",
-          "حدود النموذج المعرفية|The Model Knowledge Limits|معرفة النموذج لها تاريخ قطع وقد تتقادم؛ الأخبار والأسعار والأنظمة تتغير أسرع من التدريب؛ فعّل البحث أو زوّده بالمصدر عند الحاجة للحداثة|Model knowledge has a cutoff and can go stale; news, prices, and regulations change faster than training; enable search or supply the source when freshness matters",
+          "حدود النموذج المعرفية|The Model Knowledge Limits|معرفة كل نموذج لها تاريخ قطع يختلف باختلاف النموذج، فلا تفترض حداثتها؛ الأخبار والأسعار والأنظمة تحتاج بحثًا أو مصدرًا تزوده به؛ حتى مع البحث قد يقرأ مصدرًا ضعيفًا أو قديمًا: افتح المصدر وتأكد من تاريخه|Each model has its own knowledge cutoff, so never assume freshness; news, prices, and regulations need search or a source you supply; even with search it may read a weak or old source: open it and check its date",
         ],
       },
       {
@@ -392,8 +409,8 @@ const COURSES = [
         lessons: [
           "مشاريع Claude: سياق دائم|Claude Projects: Persistent Context|المشروع يجمع ملفات وتعليمات تبقى عبر المحادثات؛ مشروع لكل مجال عمل يمنع خلط السياقات؛ حدّث ملفات المشروع كلما تغيرت الحقيقة| A Project bundles files and instructions that persist across chats; one Project per work area prevents context mixing; update Project files whenever reality changes",
           "تعليمات المشروع الفعالة|Effective Project Instructions|اكتب الدور والجمهور وقواعد الإخراج مرة واحدة؛ التعليمات القصيرة الواضحة تتفوق على الطويلة المتناقضة؛ اذكر الممنوعات صراحة كما تذكر المطلوب|Write role, audience, and output rules once; short clear instructions beat long contradictory ones; state prohibitions explicitly, not only requirements",
-          "الأساليب المخصصة|Custom Styles|الأسلوب يضبط النبرة والبنية دون تكرار الطلب؛ ابنِ أسلوبًا من عينات كتابتك الحقيقية؛ أسلوب للتقارير وآخر للرسائل اليومية|A style fixes tone and structure without repeating requests; build a style from samples of your real writing; one style for reports, another for daily messages",
-          "الذاكرة والتفضيلات|Memory and Preferences|الذاكرة تحفظ تفضيلاتك عبر المحادثات إن فعّلتها؛ راجع ما حُفظ عنك وصحّحه دوريًا؛ لا تعتمد على الذاكرة في معلومات حساسة متغيرة|Memory keeps your preferences across chats when enabled; review and correct what is stored about you periodically; do not rely on memory for sensitive changing facts",
+          "الأساليب المخصصة|Custom Styles|الأسلوب يضبط النبرة والبنية دون تكرار الطلب كل مرة، إن توفر في سطحك وخطتك؛ ابنِ أسلوبًا من عينات كتابتك الحقيقية لا من وصف عام؛ أسلوب للتقارير وآخر للرسائل، وراجع الناتج لأن الأسلوب لا يضمن الدقة|A style sets tone and structure without repeating the request, where your surface and plan offer it; build it from real samples of your writing, not a generic description; one style for reports, another for messages — and still review, because style does not guarantee accuracy",
+          "الذاكرة والبحث في المحادثات|Memory and Chat Search|قد يتذكر Claude تفضيلاتك ويبحث في محادثات سابقة إذا فعّلت ذلك في الإعدادات وكانت خطتك تدعمه؛ راجع ما حُفظ وعدّله أو أوقفه، ولا تعتبر الذاكرة سجلًا موثوقًا لحقائق حساسة أو متغيرة؛ المحادثات الخفية والمشاريع قد تخضع لقواعد ذاكرة مختلفة فتحقق من الإعدادات|Claude may remember preferences and search past chats if you enable it in Settings and your plan supports it; review, edit, or turn off what is stored, and never treat memory as a reliable record for sensitive or changing facts; incognito chats and Projects may follow different memory rules, so check Settings",
           "تنظيم المحادثات والتسمية|Organizing and Naming Chats|سمِّ المحادثة بهدفها لا بتاريخها؛ محادثة جديدة لكل مهمة مختلفة تحفظ السياق نظيفًا؛ أرشف ما انتهى بدل حذفه إن احتجت الرجوع|Name a chat by its goal, not its date; a fresh chat per distinct task keeps context clean; archive finished chats instead of deleting when you may return",
           "مكتبة برومبتات شخصية|A Personal Prompt Library|احفظ البرومبتات التي نجحت مع سياق نجاحها؛ عمّم البرومبت بقوالب فيها فراغات للمتغيرات؛ راجع مكتبتك شهريًا واحذف ما تقادم|Save prompts that worked together with their success context; generalize prompts into templates with variable slots; review your library monthly and delete what aged out",
         ],
@@ -405,15 +422,15 @@ const COURSES = [
           "اجتماعات وملاحظات وقرارات|Meetings, Notes, and Decisions|حوّل ملاحظات الاجتماع إلى قرارات ومهام بمسؤولين ومواعيد؛ اطلب قائمة بما لم يُحسم بعد؛ مسودة متابعة جاهزة للإرسال تختصر يومًا كاملًا|Turn meeting notes into decisions and tasks with owners and dates; ask for a list of what remains undecided; a ready-to-send follow-up draft saves a full day",
           "التخطيط اليومي والأسبوعي|Daily and Weekly Planning|أعطِ Claude مهامك وقيود وقتك ليقترح ترتيبًا واقعيًا؛ رتّب بالأثر لا بالسهولة؛ خطة جيدة تترك فراغًا للطوارئ|Give Claude your tasks and time constraints for a realistic ordering; sort by impact, not ease; a good plan leaves slack for emergencies",
           "الدراسة والواجبات بلا غش|Studying Without Cheating|اطلب تلميحات وخطوات لا حلًا جاهزًا؛ اختبر نفسك بأسئلة متدرجة الصعوبة؛ الفهم الذي تبنيه بنفسك يبقى بعد الاختبار|Ask for hints and steps, not a ready solution; test yourself with graduated questions; understanding you build yourself survives the exam",
-          "الخصوصية: ما لا تشاركه|Privacy: What Not to Share|كلمات المرور والبيانات المالية والهويات لا تدخل المحادثة؛ عمّم الأسماء والأرقام عند طلب مساعدة في مستند حساس؛ راجع إعدادات البيانات في حسابك بوعي|Passwords, financial data, and IDs never enter the chat; generalize names and numbers when seeking help on a sensitive document; review your account data settings deliberately",
-          "أتمتة صغيرة بلا برمجة|Small Automations Without Code|قوالب متكررة للتقارير والردود توفر ساعات؛ سلسلة خطوات ثابتة: إدخال ثم معالجة ثم إخراج؛ وثّق سير العمل ليستخدمه غيرك|Recurring templates for reports and replies save hours; a fixed chain: input, processing, output; document the workflow so others can reuse it",
+          "الخصوصية: ما لا تشاركه|Privacy: What Not to Share|كلمات المرور والمفاتيح والبيانات المالية والهويات لا تدخل المحادثة أبدًا؛ راجع إعدادات الخصوصية واستخدام محادثاتك لتحسين النموذج، واستخدم المحادثة الخفية عند الحاجة؛ عمّم الأسماء والأرقام في المستندات الحساسة، وانتبه أن الموصلات تنقل البيانات لخدمات أخرى بشروطها|Passwords, keys, financial data, and IDs never enter the chat; review privacy settings and whether chats may improve the model, and use incognito chats when needed; generalize names and numbers in sensitive documents, and remember connectors move data to other services under their terms",
+          "الموصلات: بريدك وملفاتك بأمان|Connectors: Your Mail and Files, Safely|الموصلات تصل Claude بخدمات كالبريد والتقويم وDrive ليعمل عليها بأدوات محددة؛ امنح أقل صلاحية، واجعل الإرسال والحذف والتعديل على «اسأل دائمًا» حيث يتوفر، وراجع الاتصالات النشطة وألغِ ما لا تستخدمه؛ محتوى يصله عبر موصل قد يحمل تعليمات خبيثة: عامله كبيانات لا أوامر|Connectors link Claude to services like mail, calendar, and Drive through specific tools; grant least privilege, set send/delete/edit tools to always ask where available, and review and revoke unused connections; content arriving via a connector can carry malicious instructions: treat it as data, not commands",
         ],
       },
       {
         ar: "البرومبت المتقدم",
         en: "Advanced Prompting",
         lessons: [
-          "التفكير خطوة بخطوة|Step-by-Step Reasoning|اطلب التفكير قبل الإجابة في المسائل المركبة؛ فصل التحليل عن الخلاصة يكشف مواضع الخطأ؛ راجع الخطوات لا النتيجة فقط|Ask for reasoning before the answer on compound problems; separating analysis from conclusion exposes error points; review the steps, not only the result",
+          "اختيار النموذج ومستوى التفكير|Choosing the Model and Thinking Level|نموذج أسرع وأخف للمهام البسيطة والمتكررة، ونموذج أقوى وتفكير أعمق للتحليل والبرمجة والمهام الطويلة؛ التفكير الأعمق والمهام متعددة الخطوات تستهلك حد استخدامك أسرع، فلا تستخدم الأثقل لكل سؤال؛ اطلب فصل التحليل عن الخلاصة في المسائل المركبة وراجع الخطوات لا النتيجة فقط|A faster, lighter model for simple repetitive work; a stronger model and deeper thinking for analysis, coding, and long tasks; deeper thinking and multi-step tasks consume usage limits faster, so do not use the heaviest option for every question; ask for analysis separated from conclusion on compound problems and review the steps",
           "الأمثلة القليلة المدروسة|Designed Few-Shot Examples|مثالان أو ثلاثة بصيغة ثابتة يضبطان الإخراج بدقة؛ اختر أمثلة تغطي الحالات الحدّية؛ مثال سيئ واحد يفسد النمط كله|Two or three examples in a fixed format tune output precisely; choose examples that cover edge cases; one bad example corrupts the whole pattern",
           "وسوم XML وبنية المدخلات|XML Tags and Input Structure|الوسوم تفصل التعليمات عن البيانات عن الأمثلة؛ بنية واضحة تقلل خلط الأوامر بالمادة الخام؛ مفيدة خاصة في البرومبتات الطويلة متعددة الأجزاء|Tags separate instructions from data from examples; clear structure reduces mixing commands with raw material; especially useful in long multi-part prompts",
           "نقد ذاتي ومراجعة متعددة الأدوار|Self-Critique and Multi-Role Review|اطلب من Claude أن يهاجم إجابته كخصم ناقد؛ دور المراجع ودور المنفذ في جولتين منفصلتين؛ معايير قبول معلنة قبل التوليد ترفع الجودة|Ask Claude to attack its own answer as a critical opponent; reviewer role and executor role in separate rounds; stated acceptance criteria before generation raise quality",
@@ -434,22 +451,22 @@ const COURSES = [
     color: "var(--sage-soft)",
     ink: "var(--sage)",
     level: "mid",
-    hours: 8,
+    hours: 4,
     ar: "كلود كوورك",
     en: "Claude Cowork",
     descAr:
-      "وكيل Claude على سطح مكتبك: يقرأ ملفاتك المحلية وينفذ مهام متعددة الخطوات بموافقتك.",
+      "وكيل Claude لمهام العمل متعددة الخطوات: يعمل سحابيًا، ويصل لملفاتك المحلية عبر تطبيق سطح المكتب بصلاحيات تحددها. للخطط المدفوعة.",
     descEn:
-      "The Claude agent on your desktop: reads your local files and executes multi-step tasks with your approval.",
+      "The Claude agent for multi-step knowledge work: runs in the cloud and reaches local files through the desktop app, within permissions you set. Paid plans.",
     units: [
       {
-        ar: "الوكيل على سطح المكتب",
+        ar: "الوكيل: سحابة وجهازك",
         en: "The Desktop Agent",
         lessons: [
-          "ما Cowork وكيف يختلف عن الدردشة؟|What Cowork Is and How It Differs from Chat|الدردشة تجيب وCowork ينفّذ داخل مجلدات تختارها؛ يعمل بخطوات متتابعة ويراجع نتائجه؛ أنت المشرف الذي يوافق على الخطوات الحساسة|Chat answers, Cowork executes inside folders you choose; it works in sequential steps and checks its results; you are the supervisor approving sensitive steps",
-          "الإعداد واختيار مجلد العمل|Setup and Choosing a Work Folder|ابدأ بمجلد تجريبي فيه نسخ لا أصول؛ صلاحية المجلد تعني قدرة على القراءة والتعديل فيه؛ وسّع النطاق تدريجيًا مع بناء الثقة|Start with a sandbox folder holding copies, not originals; folder access means read and edit power inside it; widen scope gradually as trust builds",
+          "ما Cowork وكيف يختلف عن الدردشة؟|What Cowork Is and How It Differs from Chat|Cowork وكيل للعمل المعرفي بلا طرفية، للخطط المدفوعة، على سطح المكتب والويب والجوال؛ يعمل سحابيًا غالبًا ويكمل مهمته ولو أغلقت جهازك، ويصل لملفاتك ومتصفحك المحليين عبر تطبيق سطح المكتب حين يكون مفتوحًا؛ يندمج تدريجيًا مع الدردشة في تجربة موحدة فقد تبدأ المهمة من صندوق الرسائل نفسه|Cowork is an agent for knowledge work with no terminal, on paid plans, across desktop, web, and mobile; it usually runs in the cloud and continues if you close your device, reaching local files and browser through the desktop app while it is open; it is gradually merging with chat into one experience, so a task may start from the same message box",
+          "أين يعمل؟ سحابة أم جهازك|Where It Runs: Cloud or Your Computer|اسأل أولًا أين ستنفذ المهمة: سحابيًا بملفات حسابك وموصلاتك، أم محليًا عبر مجلد تربطه من سطح المكتب؛ المجلد المحلي لا يُقرأ إلا والتطبيق مفتوح، وقد تُنسخ منه الملفات اللازمة للمهمة السحابية؛ ابدأ بمجلد تجريبي فيه نسخ لا أصول ووسّع النطاق تدريجيًا|First ask where the task runs: in the cloud with your account files and connectors, or locally through a folder linked from desktop; a local folder is reachable only while the app is open, and needed files may be copied for the cloud task; start with a sandbox folder of copies, not originals, and widen gradually",
           "صياغة مهمة قابلة للتنفيذ|Framing an Executable Task|اذكر الهدف والمجلد والمخرجات ومعيار النجاح؛ المهمة الواضحة الحدود تُنفذ دون أسئلة كثيرة؛ اطلب خطة قبل التنفيذ في المهام الكبيرة|State the goal, folder, deliverables, and success criterion; a clearly bounded task executes with few questions; ask for a plan before execution on large tasks",
-          "الموافقات ومراجعة الخطوات|Approvals and Step Review|راجع كل خطوة تغيّر ملفاتك قبل اعتمادها؛ الموافقة التلقائية توفر وقتًا وتزيد المخاطرة؛ سجلّ الخطوات مرجعك عند تتبع أي خطأ|Review every step that changes your files before approving; auto-approval saves time and raises risk; the step log is your reference when tracing any error",
+          "أوضاع الموافقة: يدوي وتلقائي وتخطٍّ|Approval Modes: Manual, Auto, Skip|اليدوي يسألك قبل الإجراءات، والتلقائي يراجع كل إجراء آليًا ويحجب المشبوه لكنه قد يخطئ، والتخطي بلا أسئلة ولا فحص فلا تستخدمه إلا بثقة كاملة؛ أدوات الموصلات لها صلاحيات مستقلة: اجعل الإرسال والحذف «اسأل دائمًا» واحجب ما لا تحتاجه؛ للمال والرسائل باسمك والملفات المهمة ابقَ على اليدوي|Manual asks before actions; Auto screens each action automatically and blocks suspicious ones but can miss risks; Skip asks nothing and checks nothing, so use it only with complete trust; connector tools have separate permissions: set send and delete to always ask and block what you do not need; for money, messages in your name, and important files, stay on Manual",
         ],
       },
       {
@@ -466,8 +483,8 @@ const COURSES = [
         ar: "الأتمتة وسير العمل",
         en: "Automation and Workflows",
         lessons: [
-          "مهام متكررة مجدولة|Recurring Scheduled Tasks|تقارير دورية وتلخيص بريد وتنظيف مجلدات على جدول ثابت؛ ابدأ بمهمة أسبوعية واحدة وراقبها شهرًا؛ الأتمتة الجيدة تصمت عند النجاح وتنبّه عند الفشل|Periodic reports, mail summaries, and folder cleanups on a fixed schedule; start with one weekly task and watch it for a month; good automation stays silent on success and alerts on failure",
-          "ربط التطبيقات والموصلات|Connecting Apps and Connectors|الموصلات تصل Claude ببريدك وتقويمك وملفاتك السحابية؛ امنح أقل صلاحية تكفي للمهمة؛ راجع الاتصالات النشطة وألغِ ما لا تستخدمه|Connectors link Claude to your mail, calendar, and cloud files; grant the least permission the task needs; review active connections and revoke what you do not use",
+          "مهام متكررة مجدولة|Recurring Scheduled Tasks|جدوِل تقريرًا أو موجزًا أو بحثًا دوريًا من «المجدولة» أو بـ/schedule، وكل تشغيل جلسة مستقلة تراجع نتيجتها؛ المهام السحابية تعمل وجهازك نائم، أما ما يحتاج ملفات أو متصفحًا محليًا فيحتاج جهازك مستيقظًا والتطبيق مفتوحًا؛ صمّمها لتُعدّ مسودة لا لترسل أو تحذف باسمك وأنت غائب|Schedule a recurring report, brief, or research run from Scheduled or with /schedule; each run is its own session whose result you review; cloud tasks run while your computer sleeps, but tasks needing local files or browser need it awake with the app open; design them to draft, not to send or delete in your name while you are away",
+          "الموصلات والمهارات والإضافات|Connectors, Skills, and Plugins|الموصلات تصل Claude ببريدك وتقويمك وملفاتك، والمهارات تعلّمه إجراءً متكررًا، والإضافات Plugins تجمع مهارات وموصلات ووكلاء فرعيين في حزمة؛ راجع مصدر أي مهارة أو إضافة وملفاتها قبل تفعيلها فليست كلها مراجعة من Anthropic؛ امنح أقل صلاحية وراجع الاتصالات النشطة دوريًا|Connectors link Claude to mail, calendar, and files; Skills teach it a repeatable procedure; Plugins bundle skills, connectors, and sub-agents; review the source and files of any skill or plugin before enabling it, as not all are reviewed by Anthropic; grant least privilege and audit active connections regularly",
           "سلاسل عمل متعددة الخطوات|Multi-Step Workflows|قسّم العمل الكبير إلى مراحل بمخرجات وسيطة قابلة للفحص؛ نقطة تحقق بشرية قبل أي إرسال خارجي؛ وثّق السلسلة لتصبح إجراءً قابلًا للتكرار|Split big work into stages with inspectable intermediate outputs; a human checkpoint before any external send; document the chain so it becomes a repeatable procedure",
           "قياس الوقت الموفّر|Measuring Time Saved|سجّل زمن المهمة يدويًا قبل أتمتتها؛ احسب كلفة المراجعة ضمن المعادلة لا زمن التنفيذ فقط؛ أتمت ما يتكرر أسبوعيًا أولًا|Record the manual time before automating a task; count review cost in the equation, not execution time only; automate what repeats weekly first",
         ],
@@ -476,7 +493,7 @@ const COURSES = [
         ar: "الفرق والأمان",
         en: "Teams and Safety",
         lessons: [
-          "مشاركة سير العمل مع الفريق|Sharing Workflows with a Team|قوالب مهام موثقة يستخدمها الزملاء بثقة؛ مجلد مشترك بقواعد واضحة لما يلمسه الوكيل؛ تجربة على نطاق صغير قبل التعميم على القسم|Documented task templates colleagues can use with confidence; a shared folder with clear rules for what the agent touches; pilot small before rolling out to the department",
+          "تعليمات عامة وتعليمات مجلد|Global and Folder Instructions|التعليمات العامة تثبّت نبرتك وصيغك وخلفيتك في كل جلسة Cowork، وتعليمات المجلد تضيف سياق مشروع بعينه؛ اكتبها قصيرة ومحددة وراجع ما قد يعدّله الوكيل فيها بنفسه؛ شارك قوالب المهام الموثقة مع فريقك بعد تجربتها على نطاق صغير|Global instructions fix your tone, formats, and background across Cowork sessions; folder instructions add one project context; keep them short and specific and review changes the agent may make to them itself; share documented task templates with your team after piloting small",
           "حدود الصلاحيات والبيانات الحساسة|Permission Boundaries and Sensitive Data|مجلدات الرواتب والعقود خارج نطاق الوكيل افتراضيًا؛ البيانات الشخصية للعملاء تحتاج سياسة مكتوبة؛ الأمان قرار إداري قبل أن يكون إعدادًا تقنيًا|Payroll and contract folders stay outside agent scope by default; customer personal data needs a written policy; safety is a management decision before a technical setting",
           "عندما يخطئ الوكيل|When the Agent Goes Wrong|أوقف التنفيذ وافحص السجل قبل أي إصلاح؛ استعد من النسخة الاحتياطية بدل الترقيع اليدوي؛ حوّل كل خطأ إلى قاعدة أو قيد في المهمة القادمة|Stop execution and inspect the log before any fix; restore from backup instead of manual patching; turn every error into a rule or constraint in the next task",
         ],
@@ -496,24 +513,24 @@ const COURSES = [
     color: "var(--blue-soft)",
     ink: "var(--blue)",
     level: "adv",
-    hours: 35,
+    hours: 15,
     ar: "كلود كود",
     en: "Claude Code",
     descAr:
-      "الوكيل البرمجي في الطرفية: من أول أمر إلى المشاريع الكاملة، مع CLAUDE.md وMCP والاختبارات والنشر.",
+      "الوكيل البرمجي في الطرفية والمحرر وسطح المكتب والويب: من أول مهمة إلى المشاريع الكاملة، مع CLAUDE.md وMCP والاختبارات والنشر.",
     descEn:
-      "The coding agent in your terminal: from the first command to full projects, with CLAUDE.md, MCP, tests, and deployment.",
+      "The coding agent in terminal, editor, desktop, and web: from the first task to full projects, with CLAUDE.md, MCP, tests, and deployment.",
     units: [
       {
         ar: "الطرفية والبداية",
         en: "Terminal and Getting Started",
         lessons: [
-          "ما Claude Code؟|What Claude Code Is|وكيل يعمل داخل مشروعك: يقرأ الملفات ويعدّلها ويشغّل الأوامر؛ يختلف عن الدردشة بأنه يرى الكود الحقيقي لا نسخة تلصقها؛ أنت تراجع الفروق وتوافق قبل الاعتماد|An agent working inside your project: reads files, edits them, runs commands; unlike chat it sees the real code, not a pasted copy; you review diffs and approve before accepting",
-          "التثبيت والإعداد الأول|Installation and First Setup|ثبّت الأداة وسجّل الدخول وتحقق من الإصدار؛ شغّله من جذر المشروع لا من مجلد عشوائي؛ جرّب سؤالًا استكشافيًا قبل أي تعديل|Install the tool, sign in, and verify the version; run it from the project root, not a random folder; try an exploratory question before any edit",
+          "ما Claude Code؟|What Claude Code Is|وكيل برمجي يقرأ مشروعك ويعدّل ويشغّل أوامر واختبارات، في الطرفية والمحرر وتطبيق سطح المكتب والويب والجوال؛ الجلسة السحابية تكمل ولو أغلقت جهازك، والمحلية تعمل على ملفاتك مباشرة؛ أنت تراجع الفرق وتوافق: الوكيل ينفذ والمسؤولية عليك|A coding agent that reads your project, edits, and runs commands and tests, in terminal, editor, desktop app, web, and mobile; cloud sessions continue if you close your device, local ones work directly on your files; you review the diff and approve: the agent executes, responsibility is yours",
+          "التثبيت والإعداد الأول|Installation and First Setup|اختر سطحك أولًا: طرفية أو محرر أو تطبيق سطح مكتب أو ويب، وثبّت وسجّل الدخول من المصدر الرسمي فقط؛ في الطرفية شغّله من جذر المشروع وتحقق من الإصدار؛ جرّب سؤالًا استكشافيًا للقراءة فقط قبل أي تعديل|Pick your surface first — terminal, editor, desktop app, or web — and install and sign in only from the official source; in the terminal, run it from the project root and check the version; try a read-only exploratory question before any edit",
           "أوامر الطرفية الأساسية|Essential Terminal Commands|التنقل بين المجلدات وعرض الملفات وإنشاءها بثقة؛ افهم مسارك الحالي قبل تشغيل أي أمر مدمر؛ سجلّ الأوامر صديقك: السهم لأعلى يعيد السابق|Navigate folders, list and create files with confidence; know your current path before any destructive command; command history is your friend: up-arrow recalls the last one",
           "قراءة مشروع جديد مع الوكيل|Reading a New Project with the Agent|اطلب خريطة للمشروع: البنية ونقاط الدخول والاعتماديات؛ اسأل «أين يُنفذ كذا؟» بدل قراءة كل ملف؛ لخّص فهمك واطلب تصحيحه قبل التعديل|Ask for a project map: structure, entry points, dependencies; ask “where is X implemented?” instead of reading every file; summarize your understanding and ask for correction before editing",
-          "أوضاع الموافقة والصلاحيات|Approval Modes and Permissions|وضع يسأل عن كل خطوة ووضع ينفذ بحرية أكبر؛ ابدأ بالأكثر تحفظًا وخفف مع الثقة؛ الأوامر المدمرة تستحق موافقة صريحة دائمًا|One mode asks about every step, another executes more freely; start conservative and loosen with trust; destructive commands always deserve explicit approval",
-          "إدارة الجلسات والسياق|Managing Sessions and Context|جلسة جديدة لكل مهمة مختلفة تحفظ التركيز؛ لخّص السياق عند امتلائه بدل فقدان الخيط؛ استأنف جلسة سابقة عندما تكمل عملًا بدأته| A fresh session per distinct task preserves focus; compact context when it fills instead of losing the thread; resume a previous session when continuing started work",
+          "أوضاع الموافقة والصلاحيات|Approval Modes and Permissions|وضع الخطة للاستكشاف بلا تعديل، وأوضاع تسأل قبل التعديل أو تنفيذ الأوامر، وأوضاع أكثر حرية بفحص آلي أو بدونه حسب السطح؛ ابدأ بالأكثر تحفظًا، وقيّد الأدوات والمسارات بقواعد سماح وسؤال وحجب، ولا تجعل الحرية الكاملة عادة؛ العزل Sandbox إن فعّلته يقيّد أوامر الطرفية ولا يشمل كل أداة كالخطافات وخوادم MCP|Plan mode explores without editing; other modes ask before edits or commands, or run more freely with or without automated checks depending on surface; start conservative and bound tools and paths with allow, ask, and deny rules; sandboxing, if enabled, constrains shell commands but not every tool such as hooks and MCP servers",
+          "إدارة الجلسات والسياق|Managing Sessions and Context|جلسة لكل مهمة، وراقب استهلاك السياق واختصره أو ابدأ نظيفًا قبل أن يتلوث بمحاولات فاشلة؛ استأنف جلسة سابقة حين تكمل عملها، وانتبه أن نسخة منقولة بين السحابة والطرفية قد تتفرع ولا تتزامن؛ نقاط الحفظ والرجوع تساعدك، لكن Git هو شبكة الأمان الحقيقية|One session per task; watch context use and compact or start clean before failed attempts pollute it; resume a prior session when continuing its work, and note a session moved between cloud and terminal can fork rather than sync; checkpoints and rewind help, but Git is the real safety net",
           "أول تعديل آمن|Your First Safe Edit|اختر تغييرًا صغيرًا قابلًا للعكس في مشروع تجريبي؛ راجع الفرق سطرًا سطرًا قبل القبول؛ شغّل الاختبارات أو التطبيق بعد كل تعديل|Pick a small reversible change in a sandbox project; review the diff line by line before accepting; run tests or the app after every edit",
         ],
       },
@@ -535,13 +552,13 @@ const COURSES = [
         ar: "CLAUDE.md والخطافات وMCP والوكلاء الفرعيون",
         en: "CLAUDE.md, Hooks, MCP, and Subagents",
         lessons: [
-          "ملف CLAUDE.md: ذاكرة المشروع|CLAUDE.md: Project Memory|ملف يقرأه الوكيل كل جلسة: أوامر البناء والاختبار وقواعد الأسلوب؛ قصير ومحدّث خير من طويل مهمل؛ اكتب فيه ما تكرر شرحه ثلاث مرات|A file the agent reads every session: build and test commands, style rules; short and updated beats long and neglected; write in it whatever you explained three times",
+          "ملف CLAUDE.md: ذاكرة المشروع|CLAUDE.md: Project Memory|ملف تعليمات يقرأه الوكيل كل جلسة: أوامر البناء والاختبار وقواعد الأسلوب والبنية، على مستوى المشروع أو حسابك؛ هو سياق يوجّه لا إعداد يُفرض، فالقاعدة الصارمة مكانها خطاف أو صلاحية؛ قصير ومحدّث ومحدد بأمثلة، واكتب فيه ما تكرر شرحه|An instructions file the agent reads every session: build and test commands, style rules, and structure, at project or user level; it is guiding context, not enforced configuration, so hard rules belong in a hook or permission; keep it short, current, and example-backed, and write in what you keep repeating",
           "قواعد أسلوب يلتزم بها الوكيل|Style Rules the Agent Follows|أمثلة قصيرة للنمط المطلوب والمرفوض؛ اذكر المكتبات المعتمدة والمحظورة صراحة؛ القاعدة بلا مثال تُفسَّر بطرق متعددة|Short examples of the wanted and rejected patterns; name approved and banned libraries explicitly; a rule without an example gets interpreted many ways",
-          "الخطافات Hooks|Hooks|أوامر تعمل تلقائيًا عند أحداث: قبل التعديل أو بعده؛ تنسيق تلقائي وفحص سريع بعد كل كتابة؛ خطاف يمنع لمس ملفات حساسة حماية رخيصة|Commands that run automatically on events: before or after edits; auto-format and quick checks after every write; a hook blocking sensitive files is cheap protection",
-          "الأوامر المخصصة Slash Commands|Custom Slash Commands|حوّل البرومبتات المتكررة إلى أوامر باسم قصير؛ أمر لمراجعة الكود وآخر لكتابة الاختبارات؛ شارك الأوامر مع الفريق عبر المستودع|Turn recurring prompts into short named commands; one command for code review, another for writing tests; share commands with the team through the repo",
-          "MCP: توصيل الأدوات الخارجية|MCP: Connecting External Tools|بروتوكول يصل الوكيل بقواعد بيانات وواجهات وخدمات؛ كل خادم MCP صلاحية جديدة تستحق التدقيق؛ ابدأ بخادم واحد موثوق وقيّم أثره|A protocol connecting the agent to databases, APIs, and services; every MCP server is new permission deserving scrutiny; start with one trusted server and evaluate its impact",
-          "الوكلاء الفرعيون Subagents|Subagents|وكلاء متخصصون لمهام جانبية: بحث أو مراجعة أو اختبار؛ يعملون بسياق مستقل فلا يلوثون جلستك؛ عرّف دور كل وكيل وحدود أدواته|Specialized agents for side tasks: research, review, or testing; they work in independent context so your session stays clean; define each agent role and tool limits",
-          "مهارات Skills قابلة لإعادة الاستخدام|Reusable Skills|حزم تعليمات وموارد تُستدعى عند الحاجة؛ مهارة لكتابة التقارير وأخرى لمراجعة الأمان؛ المهارة الجيدة تُختبر كأي كود|Bundles of instructions and resources invoked when needed; a skill for reports, another for security review; a good skill is tested like any code",
+          "الخطافات Hooks|Hooks|أوامر تعمل تلقائيًا عند أحداث كقبل استخدام أداة أو بعده، فينفذها البرنامج لا النموذج فلا تُنسى؛ تنسيق وفحص بعد الكتابة، وحجب لمس ملفات حساسة قبل التعديل؛ الخطاف كود يعمل بصلاحياتك خارج عزل الطرفية: راجع مصدره قبل تفعيله|Commands that run automatically on events such as before or after a tool call, executed by the program, not the model, so they are not forgotten; format and check after writes, block sensitive paths before edits; a hook is code running with your permissions outside the shell sandbox: review its source before enabling",
+          "المهارات Skills والأوامر المائلة|Skills and Slash Commands|المهارة مجلد فيه SKILL.md يصف إجراءً متكررًا ومتى يُستخدم، يستدعيه Claude عند مطابقة الوصف أو تستدعيه أنت بـ/اسمها؛ ضعها في المشروع للفريق أو حسابك لنفسك، واكتب وصفًا دقيقًا حتى لا تُستدعى في غير موضعها؛ المهارة تعليمات وموارد قد تشغّل كودًا: راجعها واختبرها كأي كود|A skill is a folder with SKILL.md describing a repeatable procedure and when to use it; Claude loads it when the description matches or you invoke it with /name; keep it in the project for the team or your account for yourself, with a precise description so it does not trigger wrongly; a skill is instructions and resources that may run code: review and test it like code",
+          "MCP: توصيل الأدوات الخارجية|MCP: Connecting External Tools|بروتوكول قياسي يصل الوكيل بخوادم أدوات: قواعد بيانات وواجهات وخدمات، محلية أو بعيدة؛ كل خادم صلاحية جديدة وبيانات جديدة قد تحمل حقن برومبت، فقيّم مصدره وقيّد أدواته وابدأ بواحد موثوق؛ راجع ما يستطيع فعله لا ما يعد به فقط|A standard protocol connecting the agent to tool servers: databases, APIs, and services, local or remote; each server is new permission and new data that may carry prompt injection, so vet its source, restrict its tools, and start with one trusted server; review what it can do, not only what it promises",
+          "الوكلاء الفرعيون Subagents|Subagents|وكلاء متخصصون بسياق مستقل وأدوات مقيدة لمهام جانبية كبحث أو مراجعة، يعيدون خلاصة فلا تتلوث جلستك؛ عرّف دور كل وكيل وحدود أدواته ونموذجه، ووازِ فقط بين مهام مستقلة لا تتشارك ملفات؛ كثرة الوكلاء تستهلك حد الاستخدام وتضاعف ما يجب مراجعته|Specialist agents with independent context and restricted tools for side tasks like research or review, returning a summary so your session stays clean; define each role, tool limits, and model, and parallelize only independent tasks that share no files; many agents consume usage limits and multiply what you must review",
+          "الإضافات Plugins وتوزيع الإعداد|Plugins and Sharing Your Setup|الإضافة حزمة توزع مهارات ووكلاء وخطافات وخوادم MCP معًا على فريقك بدل نسخ ملفات متفرقة؛ ثبّت من مصادر تثق بها وراجع ما تحمله، فإضافة واحدة قد تمنح صلاحيات واسعة؛ وثّق إصدارها وما تغيّر عند تحديثها كما توثق اعتمادًا برمجيًا|A plugin bundles skills, agents, hooks, and MCP servers to distribute to your team instead of copying scattered files; install from sources you trust and review what it carries, as one plugin can grant broad permissions; document its version and changes on update, like a software dependency",
           "إعدادات الفريق المشتركة|Shared Team Settings|إعدادات على مستوى المشروع توحّد سلوك الوكيل للجميع؛ ما يخص ذوقك الشخصي يبقى في إعداداتك المحلية؛ راجع الإعدادات المشتركة كما تراجع الكود|Project-level settings unify agent behavior for everyone; personal taste stays in your local settings; review shared settings like you review code",
           "إدارة الأسرار والمفاتيح|Managing Secrets and Keys|المفاتيح في متغيرات بيئة لا في الكود أبدًا؛ ملف تجاهل يحمي الأسرار من الالتزام بالخطأ؛ مفتاح تسرّب يُلغى فورًا لا يُخفى فقط|Keys live in environment variables, never in code; an ignore file protects secrets from accidental commits; a leaked key is revoked immediately, not just hidden",
         ],
@@ -590,9 +607,9 @@ const COURSES = [
         lessons: [
           "Claude داخل محررك|Claude Inside Your Editor|تكامل المحرر يعرض الفروق حيث تكتب؛ اختر بين الطرفية والمحرر حسب طبيعة المهمة؛ اختصارات لوحة المفاتيح تسرّع الحلقة اليومية|Editor integration shows diffs where you write; choose terminal or editor by task nature; keyboard shortcuts speed the daily loop",
           "GitHub: قضايا وطلبات وأتمتة|GitHub: Issues, PRs, and Automation|وكيل يقرأ القضية ويقترح إصلاحًا بطلب دمج؛ وصف قضية جيد بخطوات إعادة إنتاج يضاعف النجاح؛ أتمتة فحوصات على كل طلب دمج|An agent reads the issue and proposes a fix as a PR; a good issue with reproduction steps doubles success; automated checks on every pull request",
-          "واجهة برمجة Claude API|The Claude API|رسائل ونظام وأدوات: بنية أي تطبيق ذكاء اصطناعي؛ حدود المعدل والكلفة تُصمم من اليوم الأول؛ جرّب في وحدة التحكم قبل كتابة الكود|Messages, system, and tools: the structure of any AI app; rate limits and cost are designed from day one; experiment in the console before writing code",
+          "Claude API واختيار طريقة البناء|The Claude API and Choosing How to Build|ثلاث طرق: Messages API تبني بها حلقة الوكيل وأدواتك بنفسك، وAgent SDK يعطيك هيكل Claude Code برمجيًا، وخدمات وكيل مُدارة تدير الحلقة والعزل عنك؛ اختر بأقل ما يكفي: تحكم كامل أم سرعة إطلاق؛ حدود المعدل والكلفة والأمان تُصمم من اليوم الأول وتُجرَّب في وحدة التحكم قبل الكود|Three routes: the Messages API, where you build the agent loop and tools; the Agent SDK, giving you the Claude Code harness programmatically; and managed agent services running the loop and sandbox for you; choose the least that suffices: full control versus speed; design rate limits, cost, and safety from day one and experiment in the console first",
           "استدعاء الأدوات Tool Use|Tool Use|عرّف أدوات بدوال واضحة المدخلات والمخرجات؛ النموذج يقرر الاستدعاء وأنت تنفذ وتعيد النتيجة؛ تحقق من وسائط الأداة قبل تنفيذها دائمًا|Define tools as functions with clear inputs and outputs; the model decides the call, you execute and return the result; always validate tool arguments before executing",
-          "بناء وكيلك الخاص بـSDK|Building Your Own Agent with the SDK|حلقة وكيل: فكّر ثم نفّذ ثم راقب ثم كرر؛ حدود خطوات وكلفة تمنع الحلقات اللانهائية؛ سجلّ كل خطوة لتصحيح سلوك الوكيل لاحقًا|An agent loop: think, act, observe, repeat; step and cost limits prevent infinite loops; log every step to debug agent behavior later",
+          "بناء وكيلك الخاص بـSDK|Building Your Own Agent with the SDK|عرّف الهدف والأدوات والتعليمات والصلاحيات، ودع الحلقة: فكّر ثم نفّذ ثم راقب ثم كرر؛ حدود خطوات وكلفة ومهلة تمنع الحلقات اللانهائية، وموافقة بشرية قبل الإجراءات الحساسة؛ سجّل كل خطوة وقيّم على حالات ثابتة قبل توسيع النطاق|Define goal, tools, instructions, and permissions, then let the loop run: think, act, observe, repeat; step, cost, and time limits prevent infinite loops, with human approval before sensitive actions; log every step and evaluate on fixed cases before widening scope",
           "تقييم مخرجات النموذج|Evaluating Model Outputs|مجموعة حالات اختبار ثابتة تقيس جودة كل تغيير؛ تقييم بشري لعينة بجانب مقاييس آلية؛ لا تطلق تحديث برومبت دون مقارنة قبل وبعد|A fixed test-case set measures quality of every change; human rating of a sample beside automated metrics; never ship a prompt update without before-after comparison",
         ],
       },
@@ -603,8 +620,8 @@ const COURSES = [
           "تقدير العمل مع وكيل سريع|Estimating Work with a Fast Agent|الكتابة أسرع والمراجعة والاختبار يصبحان عنق الزجاجة؛ قدّر بناءً على التعقيد لا عدد الأسطر؛ وعود واقعية تحمي ثقة العميل والفريق|Writing is faster; review and testing become the bottleneck; estimate by complexity, not line count; realistic promises protect client and team trust",
           "العمل الحر وبناء منتجات|Freelancing and Building Products|نماذج أولية سريعة تختبر الفكرة قبل الاستثمار الكبير؛ عقود واضحة حول الملكية والبيانات والصيانة؛ منتج صغير يعمل خير من منصة ناقصة|Fast prototypes test the idea before big investment; clear contracts on ownership, data, and maintenance; a small working product beats an incomplete platform",
           "أخلاقيات الكود المولّد|Ethics of Generated Code|تحقق من تراخيص ما يقترحه الوكيل من مكتبات؛ لا تنسخ كودًا لا تفهمه إلى الإنتاج؛ الشفافية مع العميل حول دور الذكاء الاصطناعي|Check licenses of libraries the agent suggests; never ship code you do not understand to production; transparency with clients about the AI role",
-          "التعلم المستمر كمطور|Continuous Learning as a Developer|الوكيل يشرح لكن الفهم العميق مسؤوليتك؛ ابنِ مشاريع جانبية لتجربة تقنيات جديدة؛ تابع تحديثات الأدوات بجرعات صغيرة منتظمة|The agent explains, but deep understanding is your responsibility; build side projects to try new technologies; follow tool updates in small regular doses",
-          "ملف أعمال المطور|The Developer Portfolio|مشاريع منشورة بروابط حية وأوصاف صادقة؛ اشرح قراراتك لا تقنياتك فقط؛ مساهمات مفتوحة المصدر دليل مهارة قابل للتحقق|Published projects with live links and honest descriptions; explain your decisions, not only your technologies; open-source contributions are verifiable skill evidence",
+          "حدود الاستخدام والتكلفة|Usage Limits and Cost|المهام الطويلة والوكلاء الفرعيون والسياق الضخم تستهلك حد خطتك أسرع من سؤال قصير؛ قلّل السياق، واختر نموذجًا أخف للمهام البسيطة، وجمّع العمل المترابط في جلسة واحدة؛ راقب استهلاكك من الإعدادات بدل اكتشاف الحد في منتصف مهمة|Long tasks, subagents, and huge context consume plan limits faster than a short question; trim context, pick a lighter model for simple work, and group related work in one session; watch usage in Settings instead of discovering the limit mid-task",
+          "العمل المتوازي وGit Worktrees|Parallel Work and Git Worktrees|شجرة عمل منفصلة لكل مهمة تتيح وكلاء يعملون بالتوازي دون تصادم على الملفات نفسها؛ فرع وطلب دمج مستقل لكل شجرة، ومراجعة بشرية لكل فرق؛ التوازي يسرّع الكتابة ويضاعف المراجعة، فلا توازِ أكثر مما تستطيع مراجعته|A separate worktree per task lets agents work in parallel without colliding on the same files; an independent branch and pull request per worktree, with human review of every diff; parallelism speeds writing and multiplies review, so never parallelize beyond what you can review",
         ],
       },
       {
@@ -625,7 +642,7 @@ const COURSES = [
     color: "var(--gold-soft)",
     ink: "var(--gold)",
     level: "mid",
-    hours: 9,
+    hours: 4,
     ar: "كلود ديزاين",
     en: "Claude Design",
     descAr:
@@ -637,7 +654,7 @@ const COURSES = [
         ar: "موجز التصميم",
         en: "The Design Brief",
         lessons: [
-          "موجز يفهمه Claude| A Brief Claude Understands|الهدف والجمهور والشاشات المطلوبة وقيود الهوية في فقرة واحدة؛ مراجع بصرية بأسماء أنماط لا «اجعله جميلًا»؛ معايير نجاح قابلة للملاحظة قبل التوليد|Goal, audience, required screens, and identity constraints in one paragraph; visual references named as styles, not “make it beautiful”; observable success criteria before generating",
+          "ما Claude Design؟ وموجز يفهمه|What Claude Design Is, and a Brief It Understands|Claude Design يبني تصاميم ونماذج تفاعلية وصفحات بصرية داخل محادثة أو من تبويب Artifacts أو من Claude Code، والموقع المستقل السابق أُغلق في ديسمبر 2026؛ موجز جيد يذكر الهدف والتخطيط والمحتوى والجمهور وقيود الهوية؛ ابدأ بشاشة محورية واحدة واطلب اتجاهات مختلفة ثم طوّر المختار|Claude Design builds designs, interactive prototypes, and visual one-pagers inside a chat, from the Artifacts tab, or from Claude Code; the former standalone site closed in December 2026; a good brief states goal, layout, content, audience, and identity constraints; start with one pivotal screen, ask for distinct directions, then develop the chosen one",
           "لغة وصف الواجهات|The Language of Describing Interfaces|التسلسل البصري والمساحات البيضاء والتباين مصطلحات تتحكم بالنتيجة؛ صف البنية: ترويسة وبطاقات وتنقل سفلي؛ الألوان بأدوارها: أساسي وخلفية وتنبيه لا بأسمائها فقط|Visual hierarchy, whitespace, and contrast are terms that control the result; describe structure: header, cards, bottom navigation; colors by role: primary, background, alert — not names alone",
           "الجمهور وسياق الاستخدام|Audience and Usage Context|تصميم لكبير سن يختلف عن تصميم لمطور؛ سياق الاستخدام: أثناء القيادة أم على مكتب؟؛ إمكانية الوصول قرار تصميمي من أول مسودة|Designing for an older user differs from designing for a developer; usage context: while driving or at a desk?; accessibility is a design decision from the first draft",
         ],
@@ -647,9 +664,9 @@ const COURSES = [
         en: "Generating Designs",
         lessons: [
           "أول تصميم من برومبت|First Design from a Prompt|ابدأ بشاشة واحدة محورية لا التطبيق كله؛ اطلب ثلاث اتجاهات مختلفة ثم اختر وطوّر؛ قيّم البنية قبل الألوان والتفاصيل|Start with one pivotal screen, not the whole app; ask for three distinct directions, then pick and refine; judge structure before colors and details",
-          "التكرار البصري الموجه|Directed Visual Iteration|عدّل عنصرًا واحدًا في كل جولة: تباعد أو خط أو لون؛ اطلب مقارنة قبل وبعد لترى أثر التعديل؛ احتفظ بنسخ الاتجاهات التي أعجبتك|Change one element per round: spacing, type, or color; ask for before-after comparison to see the effect; keep copies of directions you liked",
+          "التكرار: محادثة وتعليق وتحرير مباشر|Iterating: Chat, Comments, Direct Edits|المحادثة للتغييرات البنيوية الكبيرة، والتعليق على عنصر بعينه للتعديل الموضعي، والتحرير المباشر على اللوحة للسحب والمحاذاة والضبط السريع؛ عدّل عنصرًا واحدًا في كل جولة لتعرف أثره، واحفظ نسخة قبل اتجاه جديد جذري؛ اطلب منه شرح قراراته ومراجعة إمكانية الوصول|Chat for large structural changes, inline comments on a specific element for targeted fixes, and direct canvas editing for dragging, aligning, and quick adjustments; change one element per round to see its effect, and save a copy before a radical new direction; ask it to explain decisions and review accessibility",
           "النماذج التفاعلية|Interactive Prototypes|نموذج يُنقر ويتنقل يكشف مشاكل لا تراها الصورة الثابتة؛ حالات واقعية: بيانات حقيقية الحجم لا نصوص وهمية قصيرة؛ اختبر النموذج على هاتفك لا على الشاشة الكبيرة فقط|A clickable navigable prototype reveals problems a static image hides; realistic states: real-sized data, not short dummy text; test the prototype on your phone, not only the big screen",
-          "العروض والمستندات البصرية|Presentations and Visual Documents|شرائح بسرد واحد واضح لكل شريحة؛ رسوم وبطاقات تلخص البيانات بدل جداول مزدحمة؛ هوية موحدة عبر العرض كله|Slides with one clear message per slide; charts and cards summarizing data instead of crowded tables; a unified identity across the whole deck",
+          "العروض والمستندات البصرية|Presentations and Visual Documents|العروض لها أداة Claude Slides المنفصلة، وDesign للشاشات والنماذج والمواد البصرية؛ شريحة واحدة بفكرة واحدة، ورسوم تلخص البيانات بدل جداول مزدحمة؛ هوية واحدة عبر العمل كله، وراجع كل رقم قبل النشر|Decks have their own Claude Slides tool; Design is for screens, prototypes, and visual material; one idea per slide, with charts summarizing data instead of crowded tables; one identity throughout, and check every number before publishing",
         ],
       },
       {
@@ -657,7 +674,7 @@ const COURSES = [
         en: "Design Systems",
         lessons: [
           "ألوان وخطوط ومسافات منهجية|Systematic Color, Type, and Spacing|لوحة محدودة بأدوار واضحة تتفوق على ألوان كثيرة عشوائية؛ سلم خطي بنسب ثابتة للعناوين والنصوص؛ شبكة مسافات بمضاعفات وحدة واحدة|A limited palette with clear roles beats many random colors; a type scale with fixed ratios for headings and body; a spacing grid in multiples of one unit",
-          "مكونات قابلة لإعادة الاستخدام|Reusable Components|زر وبطاقة وحقل إدخال بحالاتها: عادي ونشط ومعطّل؛ المكوّن الواحد يضمن اتساق عشرات الشاشات؛ وثّق متى يُستخدم كل مكوّن ومتى لا|Button, card, and input with states: normal, active, disabled; one component guarantees consistency across dozens of screens; document when each component is used and when not",
+          "نظام التصميم Design System|Design Systems|نظام تصميم يثبّت ألوانك وخطوطك ومكوناتك في كل تصميم جديد بدل إعادة وصفها؛ يُبنى من ملفات أو عروض أو قاعدة كود، ويُسحب من مشروعك بـ/design-sync في Claude Code؛ أنظمة التصميم للخطط المدفوعة، وراجع ما استُخرج قبل اعتماده على فريقك|A design system fixes your colors, type, and components in every new design instead of re-describing them; build it from files, decks, or a codebase, and pull it from your project with /design-sync in Claude Code; design systems are a paid-plan feature, and review what was extracted before rolling it out",
           "الوضعان الفاتح والغامق|Light and Dark Modes|الغامق ليس عكس الفاتح: أسطح متدرجة وتباين محسوب؛ اختبر النصوص الثانوية في الوضعين؛ الألوان الدلالية للنجاح والخطر تبقى مفهومة في كليهما|Dark is not inverted light: layered surfaces and calculated contrast; test secondary text in both modes; semantic success and danger colors stay readable in both",
         ],
       },
@@ -665,8 +682,8 @@ const COURSES = [
         ar: "من التصميم إلى الكود",
         en: "Design to Code",
         lessons: [
-          "تصدير HTML وCSS نظيف|Exporting Clean HTML and CSS|بنية دلالية بعناوين وأقسام لا صناديق مجهولة؛ متغيرات ألوان ومسافات في مكان واحد؛ تجاوب كامل: هاتف أولًا ثم شاشات أكبر|Semantic structure with headings and sections, not anonymous boxes; color and spacing variables in one place; fully responsive: phone first, then larger screens",
-          "تسليم التصميم للمطور|Handing Design to a Developer|مواصفات: مسافات وألوان وحالات وتفاعلات موثقة؛ أصول مصدّرة بأسماء واضحة وأحجام صحيحة؛ جولة مراجعة مشتركة قبل بدء التنفيذ|Specs: spacing, colors, states, and interactions documented; exported assets with clear names and correct sizes; a joint review round before implementation starts",
+          "المشاركة والتصدير|Sharing and Exporting|التصميم يبدأ خاصًا بك: شاركه برابط بصلاحية عرض أو تعليق أو تحرير، أو صدّره من Share ثم Export بالصيغ المتاحة لخطتك كـHTML وPDF وPPTX؛ لا تفترض صيغة بعينها كتصدير Figma إن لم ترها في القائمة؛ التصميم يستهلك من حد استخدامك العام نفسه لا حدًا منفصلًا|A design starts private: share it by link with view, comment, or edit access, or export via Share then Export in the formats your plan offers, such as HTML, PDF, and PPTX; do not assume a specific format like Figma export unless you see it in the menu; design draws from your general usage limit, not a separate one",
+          "التسليم إلى Claude Code|Handing Off to Claude Code|حين يجهز النموذج سلّمه إلى Claude Code من قائمة التصميم ليبني على عملك ونظام تصميمك بدل البدء من لقطة شاشة، أو ابدأ تصميمًا من Code بـ/design؛ راجع الفرق والاختبارات كما في أي كود، فالنموذج الجميل ليس منتجًا آمنًا بذاته؛ وثّق الحالات والتفاعلات التي لا يظهرها النموذج|When the prototype is ready, hand it off to Claude Code from the design menu so it builds on your work and design system instead of a screenshot, or start a design from Code with /design; review diffs and tests as with any code, since a beautiful prototype is not automatically a safe product; document states and interactions the prototype does not show",
           "نقد تصميم قائم وتحسينه|Critiquing and Improving an Existing Design|لقطة شاشة وطلب نقد بمعايير: وضوح وتسلسل واتساق؛ رتّب الملاحظات بالأثر على المستخدم؛ أعد التصميم محتفظًا بما يعمل أصلًا|A screenshot and a critique request by criteria: clarity, hierarchy, consistency; rank notes by user impact; redesign while keeping what already works",
         ],
       },
@@ -693,7 +710,7 @@ const COURSES = [
     color: "var(--red-soft)",
     ink: "var(--red)",
     level: "beg",
-    hours: 7,
+    hours: 4,
     ar: "إضافة كلود لكروم",
     en: "Claude Chrome Extension",
     descAr:
@@ -705,8 +722,8 @@ const COURSES = [
         ar: "وكيل المتصفح",
         en: "The Browser Agent",
         lessons: [
-          "ما إضافة Claude لكروم؟|What the Claude Chrome Extension Is|وكيل يرى الصفحة التي تراها وينقر ويكتب بموافقتك؛ يعمل داخل جلستك المسجلة فيصل لما تصل إليه أنت؛ القوة والخطر من المصدر نفسه: جلستك الحقيقية|An agent that sees the page you see, clicks and types with your approval; it works inside your signed-in session, reaching what you reach; power and risk come from the same source: your real session",
-          "التثبيت والأذونات|Installation and Permissions|ثبّت من المتجر الرسمي فقط وتحقق من الناشر؛ افهم كل إذن تمنحه قبل قبوله؛ قيّد عمل الإضافة بمواقع محددة إن أمكن|Install only from the official store and verify the publisher; understand every permission before granting it; restrict the extension to specific sites if possible",
+          "ما Claude in Chrome؟|What Claude in Chrome Is|إضافة متصفح للخطط المدفوعة تقرأ الصفحة وتنقر وتكتب وتتنقل بجلستك المسجلة، من لوحة جانبية تعمل كجلسة Cowork أو من Cowork وClaude Code؛ يلتقط صورًا للتبويب ليفهمه، فكل ما يظهر فيه يدخل المحادثة؛ القوة والخطر من المصدر نفسه: جلستك الحقيقية|A paid-plan browser extension that reads pages, clicks, types, and navigates in your signed-in session, from a side panel running as a Cowork session or from Cowork and Claude Code; it screenshots the tab to understand it, so anything visible enters the conversation; power and risk share one source: your real session",
+          "التثبيت وأوضاع الأذونات|Installation and Permission Modes|ثبّت من المتجر الرسمي وتحقق من الناشر، ثم اختر وضعك: موافقة يدوية قبل كل إجراء، أو تلقائية بفحص آلي قد يخطئ، أو تخطي الكل بلا فحص؛ إذن موقع دائم يعني إجراءات متعددة دون سؤال، فاجعله لمواقع تثق بها تمامًا فقط؛ راجع أذونات المواقع من إعدادات الإضافة وألغِ ما انتهت حاجته|Install from the official store and verify the publisher, then choose your mode: manual approval before each action, automatic with a safety screen that can miss risks, or skip-all with no screening; permanent site permission means multiple actions without asking, so reserve it for sites you fully trust; review site permissions in extension settings and revoke what you no longer need",
           "أول مهمة آمنة|Your First Safe Task|ابدأ بمهمة قراءة فقط: تلخيص مقال أو استخراج نقاط؛ راقب خطوات الوكيل لتتعلم أسلوبه؛ انتقل للإجراءات تدريجيًا بعد بناء الفهم|Start with a read-only task: summarize an article or extract points; watch the agent steps to learn its style; move to actions gradually after building understanding",
           "صياغة تعليمات التصفح|Writing Browsing Instructions|اذكر الموقع والهدف والحدود: ما لا يجب لمسه؛ «توقف واسألني قبل أي إرسال أو شراء» قاعدة ذهبية؛ نتيجة متوقعة واضحة تمنع التجول العشوائي|State the site, goal, and boundaries: what must not be touched; “stop and ask me before any submit or purchase” is a golden rule; a clear expected result prevents random wandering",
         ],
@@ -716,8 +733,8 @@ const COURSES = [
         en: "Everyday Tasks",
         lessons: [
           "تلخيص الصفحات والمقالات|Summarizing Pages and Articles|ملخص بمستوى تختاره: سطر أو فقرة أو نقاط؛ اسأل عن أجزاء محددة من الصفحة المفتوحة؛ قارن بين صفحتين مفتوحتين في تبويبين|A summary at your chosen level: a line, a paragraph, or points; ask about specific parts of the open page; compare two pages open in two tabs",
-          "ملء النماذج المتكررة|Filling Recurring Forms|بيانات ثابتة تُملأ تلقائيًا وتراجعها قبل الإرسال؛ لا تدع الوكيل يرسل نيابة عنك دون مراجعة؛ النماذج الحكومية والمالية مراجعة بشرية كاملة|Fixed data filled automatically, reviewed by you before submit; never let the agent submit on your behalf unreviewed; government and financial forms get full human review",
-          "التسوق والمقارنة|Shopping and Comparison|جمع مواصفات وأسعار من متاجر متعددة في جدول واحد؛ تحقق من السعر النهائي والشروط بنفسك قبل الشراء؛ قرار الشراء والدفع يبقى بيدك دائمًا|Gather specs and prices from multiple stores into one table; verify final price and terms yourself before buying; the purchase and payment decision always stays yours",
+          "ملء النماذج وحدود الممنوع|Filling Forms and Prohibited Actions|املأ البيانات الثابتة وراجع قبل الإرسال، وإدخال معلومات حساسة أو حذف دائم يحتاج إذنك الصريح مهما كان الوضع؛ الشراء والمعاملات المالية وإنشاء الحسابات والتعامل ببيانات بطاقة أو هوية ممنوعة على الوكيل في كل الأوضاع؛ تسجيل الدخول يتم بنموذج آمن تملؤه أنت لا بكلمة مرور تعطيه إياها|Fill fixed data and review before submitting; entering sensitive information or permanent deletion needs your explicit permission in every mode; purchases, financial transactions, account creation, and handling card or ID data are prohibited for the agent in all modes; sign-in uses a secure form you fill yourself, not a password you hand it",
+          "التسوق والمقارنة|Shopping and Comparison|جمع مواصفات وأسعار من متاجر متعددة في جدول واحد مع روابط المصادر وتاريخ الجمع؛ تحقق بنفسك من السعر النهائي والشروط والتوفر قبل أي قرار؛ إتمام الشراء والدفع ممنوع على الوكيل أصلًا، فهو يقارن وأنت تشتري|Collect specs and prices from multiple stores into one table with source links and collection date; verify final price, terms, and availability yourself before deciding; completing purchase and payment is prohibited for the agent, so it compares and you buy",
           "إدارة البريد والتقويم من المتصفح|Mail and Calendar from the Browser|فرز الرسائل ومسودات ردود تراجعها قبل الإرسال؛ جدولة مواعيد مع تأكيد المنطقة الزمنية؛ لا حذف جماعي دون قائمة مراجعة أولًا|Triage messages and draft replies you review before sending; schedule appointments with timezone confirmation; no bulk deletion without a review list first",
         ],
       },
@@ -727,7 +744,7 @@ const COURSES = [
         lessons: [
           "بحث متعدد المصادر|Multi-Source Research|وكيل يزور مصادر عدة ويجمع خلاصة موثقة بروابطها؛ اطلب تمييز المتفق عليه من المختلف فيه؛ افتح أهم مصدرين بنفسك للتحقق|An agent visits several sources and compiles a summary documented with links; ask it to separate agreed facts from disputed ones; open the two most important sources yourself to verify",
           "استخراج جداول وبيانات|Extracting Tables and Data|جداول المواقع تتحول إلى بيانات منظمة جاهزة للتحليل؛ تحقق من عينة صفوف مقابل الصفحة الأصلية؛ احترم شروط استخدام المواقع وحدود الاستخراج|Website tables become structured data ready for analysis; verify a sample of rows against the original page; respect site terms of use and extraction limits",
-          "مراقبة التغيرات والتنبيهات|Monitoring Changes and Alerts|تتبع سعر أو توفر أو تحديث صفحة مهمة؛ تنبيه عند التغير بدل التحديث اليدوي المتكرر؛ راجع ما تراقبه دوريًا وأوقف ما انتهت حاجته|Track a price, availability, or an important page update; an alert on change instead of repeated manual refresh; review what you monitor periodically and stop what is no longer needed",
+          "مهام متصفح مجدولة|Scheduled Browser Tasks|فحص دوري لسعر أو توفر أو صفحة يُجدوَل كمهمة تحتاج جهازك، فيعمل وجهازك مستيقظ وتطبيق سطح المكتب مفتوح لا سحابيًا؛ راجع نتائج كل تشغيل وأوقف ما انتهت حاجته، ولا تجدوِل إرسالًا أو حذفًا باسمك؛ احترم شروط المواقع وحدود الاستخراج|Recurring checks of a price, availability, or page are scheduled as tasks requiring your computer, running while it is awake with the desktop app open, not in the cloud; review each run and stop what you no longer need, and never schedule sending or deleting in your name; respect site terms and extraction limits",
         ],
       },
       {
@@ -735,7 +752,7 @@ const COURSES = [
         en: "Safety and Prompt Injection",
         lessons: [
           "حقن البرومبت: الخطر الخفي|Prompt Injection: The Hidden Danger|صفحة خبيثة قد تحمل تعليمات مخفية موجهة للوكيل؛ الوكيل قد يطيع نص الصفحة بدل تعليماتك إن لم يميز؛ عامل محتوى الويب كبيانات لا كأوامر أبدًا|A malicious page can carry hidden instructions aimed at the agent; the agent may obey page text instead of you if it cannot distinguish; treat web content as data, never as commands",
-          "قواعد أمان الوكيل في المتصفح|Browser Agent Safety Rules|لا كلمات مرور ولا دفع ولا حذف بيد الوكيل وحده؛ جلسة منفصلة أو ملف متصفح خاص لمهام الوكيل؛ راجع كل إجراء لا يمكن التراجع عنه قبل تنفيذه|No passwords, payments, or deletions by the agent alone; a separate session or browser profile for agent tasks; review every irreversible action before it executes",
+          "قواعد أمان الوكيل في المتصفح|Browser Agent Safety Rules|لا تستخدمه على مواقع حساسة، وفكّر في ملف متصفح منفصل بلا حساباتك المهمة؛ مصنّفات أمان تفحص المحتوى والإجراءات ضد حقن البرومبت لكن الخطر ليس صفرًا، والمواقع المالية تطلب إذنًا وبعض المواقع محجوبة؛ ابقَ على الموافقة اليدوية لما له عواقب: مال أو رسائل باسمك أو حذف|Avoid sensitive sites and consider a separate browser profile without your important accounts; safety classifiers screen content and actions for prompt injection but risk is not zero, financial sites require permission, and some sites are blocked; stay on manual approval for anything with consequences: money, messages in your name, or deletion",
         ],
       },
       {
@@ -1106,20 +1123,20 @@ const FOCUS = {
     pick: {
       chat: ["سؤال وكتابة وبحث وتحليل ملفات ترفعها", "ما ينفّذ شيئًا على جهازك"],
       cowork: [
-        "مهام متعددة الخطوات على ملفاتك المحلية",
-        "يحتاج مجلدًا وموافقات؛ راقب الحذف والتعديل الجماعي",
+        "مهام عمل متعددة الخطوات: تقارير وملفات وموصلات وجدولة (خطط مدفوعة)",
+        "أوضاع موافقة وصلاحيات موصلات؛ الحذف والإرسال بيدك",
       ],
       code: [
         "بناء وتعديل برامج من الطرفية أو المحرر، وبناء الوكلاء",
         "يحتاج مراجعة الفرق وتشغيل الاختبارات",
       ],
       design: [
-        "نماذج واجهات وعروض من موجز تصميم",
-        "نموذج للتجربة، لا منتج نهائي بلا تطوير",
+        "نماذج واجهات وعروض داخل المحادثة من موجز تصميم",
+        "نموذج للتجربة والتسليم إلى Code، لا منتج نهائي بذاته",
       ],
       chrome: [
-        "قراءة وتلخيص ومقارنة واستخراج داخل المتصفح",
-        "خطر حقن البرومبت؛ لا دفع ولا كلمات مرور",
+        "قراءة ونقر وكتابة ومقارنة واستخراج داخل متصفحك (خطط مدفوعة)",
+        "خطر حقن البرومبت؛ الشراء والدفع ممنوعان عليه أصلًا",
       ],
     },
     agent: [
@@ -1178,20 +1195,20 @@ const FOCUS = {
         "Executes nothing on your device",
       ],
       cowork: [
-        "Multi-step tasks on your local files",
-        "Needs a folder and approvals; watch deletions and bulk edits",
+        "Multi-step work: reports, files, connectors, scheduling (paid plans)",
+        "Approval modes and connector permissions; deletion and sending stay yours",
       ],
       code: [
         "Building and editing software from terminal or editor, and building agents",
         "Needs diff review and running tests",
       ],
       design: [
-        "Interface prototypes and decks from a design brief",
-        "A prototype to test, not a finished product without development",
+        "Interface prototypes and decks inside chat from a design brief",
+        "A prototype to test and hand off to Code, not a finished product by itself",
       ],
       chrome: [
-        "Reading, summarizing, comparing, extracting in the browser",
-        "Prompt-injection risk; no payments, no passwords",
+        "Reading, clicking, typing, comparing, extracting in your browser (paid plans)",
+        "Prompt-injection risk; purchases and payments are prohibited for it",
       ],
     },
     agent: [
@@ -1240,11 +1257,11 @@ const COURSE_CAN = {
   },
   cowork: {
     canAr:
-      "ينفّذ مهام متعددة الخطوات على مجلد تختاره: تنظيم ملفات، تقارير، معالجة جماعية، مهام مجدولة.",
+      "ينفّذ مهام متعددة الخطوات سحابيًا أو على ملفات محلية تربطها: تقارير، تنظيم، معالجة جماعية، موصلات، ومهام مجدولة.",
     cantAr:
       "صلاحياته منك أنت؛ الحذف والتعديل الجماعي يحتاجان نسخة احتياطية وموافقة صريحة.",
     canEn:
-      "Multi-step tasks on a folder you choose: organizing files, reports, batch processing, scheduled tasks.",
+      "Multi-step tasks in the cloud or on linked local files: reports, organizing, batch processing, connectors, scheduled tasks.",
     cantEn:
       "Its permissions come from you; deletions and bulk edits need a backup and explicit approval.",
   },
@@ -1269,11 +1286,11 @@ const COURSE_CAN = {
       "A prototype is a start, not the end; real data, accessibility, and final development are on you.",
   },
   chrome: {
-    canAr: "يقرأ الصفحات ويلخّص ويقارن ويستخرج جداول وبيانات داخل متصفحك.",
+    canAr: "يقرأ الصفحات وينقر ويكتب ويلخّص ويقارن ويستخرج جداول داخل متصفحك بجلستك المسجلة.",
     cantAr:
       "صفحات الويب قد تحقن تعليمات خبيثة؛ لا دفع ولا كلمات مرور ولا حذف دون مراجعتك.",
     canEn:
-      "Reads pages, summarizes, compares, and extracts tables and data inside your browser.",
+      "Reads pages, clicks, types, summarizes, compares, and extracts tables in your signed-in browser.",
     cantEn:
       "Web pages can inject malicious instructions; no payments, passwords, or deletions without your review.",
   },
@@ -1285,55 +1302,55 @@ const PRODUCTS = {
     chat: {
       what: "وجه كلود الأشهر: محادثة تسأل فيها ويجاوب. يكتب ويلخّص ويترجم ويحلّل ملفات وصورًا ترفعها له بنفسك.",
       analogy:
-        "موظف ذكي تستشيره في مكتبه: يعطيك الجواب والنص والخطة، لكنه ما يلمس جهازك ولا ملفاتك.",
+        "موظف ذكي تستشيره في مكتبه: يعطيك الجواب والنص والخطة، لكنه لا يلمس جهازك ولا ملفاتك.",
       where: "موقع claude.ai وتطبيق الجوال وسطح المكتب.",
       example:
         "«لخّص هذا التقرير، واكتب لي بريد اعتذار للعميل، واشرح لي هذا المفهوم بمثال».",
       skill: "لا. هذا مدخل الجميع، وبداية أي استخدام.",
-      choose: "تبغى جوابًا أو نصًا أو تحليلًا لشيء تعطيه إياه، وتنفّذ أنت الباقي.",
+      choose: "تريد جوابًا أو نصًا أو تحليلًا لشيء تعطيه إياه، وتنفّذ أنت الباقي.",
     },
     cowork: {
-      what: "كلود كمساعد تنفيذي على كمبيوترك: تعطيه مجلدًا ومهمة من عدة خطوات، فيقرأ الملفات وينشئ تقارير وينظّم ويعالج دفعات، بموافقتك على الخطوات الحساسة.",
+      what: "كلود كمساعد تنفيذي لمهام عمل من عدة خطوات: يبحث وينشئ تقارير وجداول وينظّم ملفات ويعالج دفعات، سحابيًا غالبًا، ويصل لملفاتك المحلية عبر تطبيق سطح المكتب. للخطط المدفوعة.",
       analogy:
-        "مساعد مكتب يجلس على ملفاتك فعلًا: ما يكتفي بأن يقول لك «سوِّ كذا»، بل يسوّيها ويعرض عليك النتيجة.",
-      where: "تطبيق Claude على سطح المكتب، داخل مجلد تختاره أنت.",
+        "مساعد مكتب تعطيه المهمة كاملة: لا يكتفي بأن يقول لك «افعل كذا»، بل ينفذها ويعرض عليك النتيجة لتراجعها.",
+      where: "سطح المكتب والويب والجوال، ويندمج تدريجيًا مع الدردشة. ملفاتك المحلية تحتاج تطبيق سطح المكتب مفتوحًا.",
       example:
         "«من ملفات هذا المجلد، اجمع فواتير الشهر في جدول، ورتّب الباقي في مجلدات حسب النوع».",
       skill: "لا. يحتاج وضوح مهمة ومراجعة، لا برمجة.",
-      choose: "عندك شغل مكتبي متكرر على ملفاتك: تقارير، تنظيم، معالجة جماعية.",
+      choose: "لديك عمل مكتبي متكرر على ملفاتك: تقارير، تنظيم، معالجة جماعية.",
     },
     code: {
       what: "كلود كمبرمج يعمل داخل مشروعك البرمجي: يقرأ ملفات المشروع كلها، يعدّل الكود، يبني ميزات، يشغّل الأوامر والاختبارات، ويصلح الأخطاء بنفسه في حلقة حتى تنجح.",
       analogy:
-        "مبرمج يجلس على جهازك ومشروعك: ما يعطيك كودًا تنسخه وتلصقه، بل يفتح الملفات ويعدّلها ويجرّب ويعرض عليك الفرق لتراجعه.",
+        "مبرمج يجلس على جهازك ومشروعك: لا يعطيك كودًا تنسخه وتلصقه، بل يفتح الملفات ويعدّلها ويجرّب ويعرض عليك الفرق لتراجعه.",
       where:
-        "الطرفية (Terminal) أو محرر الكود مثل VS Code، وعلى سطح المكتب والويب أيضًا.",
+        "الطرفية أو محرر الكود أو تطبيق سطح المكتب أو الويب أو الجوال؛ جلسات محلية على جهازك أو سحابية تكمل ولو أغلقته.",
       example:
-        "«زر تسجيل الدخول ما يشتغل: دوّر على السبب في المشروع، صلّحه، وشغّل الاختبارات».",
+        "«زر تسجيل الدخول لا يعمل: ابحث عن السبب في المشروع، وأصلحه، وشغّل الاختبارات».",
       skill:
-        "أساسيات فقط: تفهم ما هي الملفات والمجلدات، وتراجع التغييرات. ما يحتاج تكون خبيرًا، لكنه مصمم لشغل البرمجيات.",
+        "أساسيات فقط: تفهم ما هي الملفات والمجلدات، وتراجع التغييرات. لا يحتاج أن تكون خبيرًا، لكنه مصمم لعمل البرمجيات.",
       choose:
-        "عندك مشروع برمجي تبغى تبنيه أو تعدّله أو تبني به وكيلًا. لو ما عندك كود أصلًا، غالبًا ما تحتاجه.",
+        "لديك مشروع برمجي تريد بناءه أو تعديله أو بناء وكيل به. إن لم يكن لديك كود أصلًا، فغالبًا لا تحتاجه.",
     },
     design: {
-      what: "كلود كمصمم نماذج: تصف له واجهة أو عرضًا، فيرسم نموذجًا تفاعليًا تقدر تتصفحه وتعدّل عليه بالكلام، بدل صورة ثابتة.",
+      what: "كلود كمصمم نماذج داخل المحادثة: تصف واجهة أو مادة بصرية فيبني نموذجًا تفاعليًا على لوحة بجانب المحادثة، تعدّله بالكلام أو التعليق على عنصر أو التحرير المباشر، ثم تشاركه أو تصدّره أو تسلّمه إلى Claude Code.",
       analogy:
-        "مصمم يرسم قدامك على لوح حي: تقول «كبّر الزر وغيّر الألوان» فيتعدّل النموذج فورًا.",
-      where: "مساحة تصميم بصرية في المتصفح، بمحادثة بجانب النموذج.",
+        "مصمم يرسم أمامك على لوح حي: تقول «اجعل الزر أكبر وغيّر الألوان» فيتعدّل النموذج فورًا.",
+      where: "داخل أي محادثة أو تبويب Artifacts أو Claude Code. الموقع المستقل السابق أُغلق في ديسمبر 2026.",
       example:
-        "«سوِّ نموذج تطبيق حجز مواعيد: شاشة رئيسية وصفحة تأكيد، بألوان هادئة».",
+        "«اصنع نموذج تطبيق حجز مواعيد: شاشة رئيسية وصفحة تأكيد، بألوان هادئة».",
       skill: "لا. يحتاج موجزًا واضحًا وذوقًا في المراجعة، لا كودًا.",
-      choose: "تبغى تشوف فكرتك واجهةً حية وتجرّبها قبل ما يبنيها مبرمج.",
+      choose: "تريد أن ترى فكرتك واجهةً حية وتجربها قبل أن يبنيها مبرمج.",
     },
     chrome: {
-      what: "كلود داخل متصفحك: يقرأ الصفحة المفتوحة قدامك، يلخّصها ويقارن بين التبويبات ويستخرج الجداول، ويقدر ينفّذ خطوات في المواقع بموافقتك.",
+      what: "كلود داخل متصفحك بجلستك المسجلة: يقرأ الصفحات وينقر ويكتب ويقارن ويستخرج الجداول، من لوحة جانبية أو عبر Cowork وCode. للخطط المدفوعة، والشراء والدفع ممنوعان عليه.",
       analogy:
-        "مساعد يتصفح معك وينظر لنفس شاشتك، بدل ما تنسخ له محتوى كل صفحة بنفسك.",
-      where: "إضافة في متصفح Chrome، في لوحة جانبية بجانب الصفحة.",
+        "مساعد يتصفح معك وينظر إلى الشاشة نفسها، بدل أن تنسخ له محتوى كل صفحة بنفسك.",
+      where: "إضافة Chrome في لوحة جانبية تعمل كجلسة Cowork، أو مهام متصفح من Cowork وClaude Code.",
       example:
         "«قارن بين هذين المنتجين المفتوحين، واستخرج الأسعار والمواصفات في جدول».",
-      skill: "لا. يحتاج حذرًا: لا دفع ولا كلمات مرور ولا حذف دون مراجعتك.",
-      choose: "شغلك داخل مواقع الويب: بحث ومقارنة واستخراج بيانات من صفحات.",
+      skill: "لا. يحتاج حذرًا: موافقة يدوية لما له عواقب، وملف متصفح منفصل لحساباتك المهمة.",
+      choose: "عملك داخل مواقع الويب: بحث ومقارنة واستخراج بيانات من صفحات.",
     },
   },
   en: {
@@ -1349,10 +1366,10 @@ const PRODUCTS = {
         "You want an answer, a text, or an analysis of something you hand it — and you do the rest.",
     },
     cowork: {
-      what: "Claude as an executive assistant on your computer: give it a folder and a multi-step task, and it reads files, creates reports, organizes, and processes batches — with your approval on sensitive steps.",
+      what: "Claude as an executive assistant for multi-step work: it researches, creates reports and spreadsheets, organizes files, and processes batches — usually in the cloud, reaching local files through the desktop app. Paid plans.",
       analogy:
         "An office assistant who actually sits with your files: it does not just tell you “do this”, it does it and shows you the result.",
-      where: "The Claude desktop app, inside a folder you choose.",
+      where: "Desktop, web, and mobile, gradually merging with chat. Local files need the desktop app open.",
       example:
         "“From this folder, collect this month’s invoices into a table and sort the rest into folders by type.”",
       skill: "No. It needs a clear task and your review, not programming.",
@@ -1364,7 +1381,7 @@ const PRODUCTS = {
       analogy:
         "A programmer sitting at your machine and project: it does not hand you code to copy-paste, it opens the files, edits them, tests, and shows you the diff to review.",
       where:
-        "The terminal or a code editor like VS Code, plus desktop and web.",
+        "Terminal, code editor, desktop app, web, or mobile; local sessions on your machine or cloud sessions that continue if you close it.",
       example:
         "“The login button is broken: find the cause in the project, fix it, and run the tests.”",
       skill:
@@ -1373,11 +1390,11 @@ const PRODUCTS = {
         "You have a software project to build or change, or an agent to build. With no code at all, you probably do not need it.",
     },
     design: {
-      what: "Claude as a prototype designer: describe an interface or a deck, and it draws an interactive prototype you can click through and revise by talking, instead of a static picture.",
+      what: "Claude as a prototype designer inside the conversation: describe an interface or deck and it builds an interactive prototype on a canvas beside the chat, revised by talking, inline comments, or direct edits, then shared, exported, or handed off to Claude Code.",
       analogy:
         "A designer sketching live in front of you: say “bigger button, calmer colors” and the prototype updates instantly.",
       where:
-        "A visual design canvas in the browser, with chat beside the prototype.",
+        "Inside any chat, the Artifacts tab, or Claude Code. The former standalone site closed in December 2026.",
       example:
         "“Make an appointment-booking app prototype: home screen and confirmation page, calm colors.”",
       skill: "No. It needs a clear brief and taste in review, not code.",
@@ -1385,14 +1402,14 @@ const PRODUCTS = {
         "You want to see your idea as a living interface and test it before a developer builds it.",
     },
     chrome: {
-      what: "Claude inside your browser: it reads the page open in front of you, summarizes it, compares tabs, extracts tables, and can perform steps on sites with your approval.",
+      what: "Claude inside your browser in your signed-in session: it reads pages, clicks, types, compares, and extracts tables, from a side panel or through Cowork and Code. Paid plans; purchases and payments are prohibited for it.",
       analogy:
         "An assistant browsing beside you, looking at your screen — instead of you copy-pasting every page to it.",
-      where: "A Chrome extension, in a side panel next to the page.",
+      where: "A Chrome extension side panel running as a Cowork session, or browser tasks from Cowork and Claude Code.",
       example:
         "“Compare these two open products and extract prices and specs into a table.”",
       skill:
-        "No. It needs caution: no payments, passwords, or deletions without your review.",
+        "No. It needs caution: manual approval for anything with consequences, and a separate browser profile for important accounts.",
       choose:
         "Your work lives on websites: research, comparison, extracting data from pages.",
     },
@@ -1435,7 +1452,7 @@ const GLOSSARY = {
     [
       "النموذج",
       "Model",
-      "العقل نفسه (مثل عائلة Claude). المنتجات الخمسة واجهات وأماكن مختلفة لنفس العقل تقريبًا.",
+      "عائلة نماذج بقدرات وسرعات مختلفة. الأسطح الخمسة أماكن وأدوات وصلاحيات مختلفة، وقد يختلف النموذج المتاح بينها.",
     ],
     [
       "البرومبت",
@@ -1482,12 +1499,27 @@ const GLOSSARY = {
       "Artifact",
       "مستند أو جدول أو نموذج يبنيه كلود داخل المحادثة، تقدر تحرّره وتنزّله بدل نص عادي.",
     ],
+    [
+      "الموصّل",
+      "Connector",
+      "ربط رسمي بخدمة كالبريد أو Drive يمنح كلود أدوات محددة عليها. كل موصّل صلاحية تراجعها وتقدر تلغيها.",
+    ],
+    [
+      "المهارة",
+      "Skill",
+      "حزمة تعليمات وموارد تعلّم كلود إجراءً متكررًا، تُستدعى عند مطابقة وصفها أو بأمر مائل.",
+    ],
+    [
+      "وضع الموافقة",
+      "Approval mode",
+      "كم مرة يسألك الوكيل قبل التنفيذ: يدوي، أو تلقائي بفحص آلي، أو تخطي الكل بلا فحص.",
+    ],
   ],
   en: [
     [
       "Model",
       "النموذج",
-      "The brain itself (the Claude family). The five products are different faces and places for roughly the same brain.",
+      "A family of models with different capability and speed. The five surfaces differ in place, tools, and permissions, and the available model may differ between them.",
     ],
     [
       "Prompt",
@@ -1534,6 +1566,21 @@ const GLOSSARY = {
       "المخرج التفاعلي",
       "A document, table, or prototype Claude builds inside the chat that you can edit and download, instead of plain text.",
     ],
+    [
+      "Connector",
+      "الموصّل",
+      "An official link to a service like mail or Drive giving Claude specific tools on it. Each connector is a permission you can review and revoke.",
+    ],
+    [
+      "Skill",
+      "المهارة",
+      "A bundle of instructions and resources teaching Claude a repeatable procedure, loaded when its description matches or by slash command.",
+    ],
+    [
+      "Approval mode",
+      "وضع الموافقة",
+      "How often the agent asks before acting: manual, automatic with a safety screen, or skip-all with no screening.",
+    ],
   ],
 };
 
@@ -1570,6 +1617,21 @@ const TEMPLATES = {
       "Cowork أو Code أو Chrome: خطة وموافقة وحدود قبل التنفيذ.",
       "المهمة: [هدف واحد]. النطاق: [مجلد / موقع / ملفات محددة].\nالمخرجات: [ملف أو نتيجة قابلة للفحص]. معيار النجاح: [كيف نتحقق؟]\n١) اعرض خطتك أولًا وانتظر موافقتي.\n٢) لا تحذف ولا ترسل ولا تدفع شيئًا دون سؤالي.\n٣) اعمل على نسخ تجريبية، واحتفظ بنسخة احتياطية قبل أي عملية جماعية.\n٤) في النهاية: تقرير بما تغيّر فعلًا، لا بما نويت تغييره.",
     ],
+    [
+      "مهمة مجدولة آمنة",
+      "تقرير دوري يعمل وأنت غائب دون إرسال أو حذف باسمك.",
+      "المهمة المجدولة: [التقرير أو الموجز]. التكرار: [اليوم والوقت والمنطقة الزمنية].\nالمصادر المسموحة: [موصلات وملفات محددة]. المخرجات: مسودة قابلة للمراجعة فقط.\nممنوع: الإرسال أو الحذف أو التعديل على الأصول. إذا نقص مصدر أو تعارضت البيانات، اذكر ذلك بدل التخمين.\nفي كل تشغيل: ملخص بما تغيّر منذ التشغيل السابق، وروابط المصادر.",
+    ],
+    [
+      "مراجعة صلاحيات وكيل",
+      "فحص دوري قبل أن تتراكم الصلاحيات المنسية.",
+      "راجع معي صلاحياتي الحالية خطوة بخطوة:\n١) الموصلات النشطة وأدوات الإرسال والحذف والتعديل فيها.\n٢) المواقع المسموحة دائمًا في المتصفح.\n٣) المهارات والإضافات وخوادم MCP المفعّلة ومصادرها.\nلكل بند: ما الخطر؟ وما أقل صلاحية تكفي؟ ثم قرر معي: إبقاء أو تقييد أو إلغاء.",
+    ],
+    [
+      "موجز تصميم وتسليم",
+      "من الفكرة إلى نموذج قابل للتسليم إلى Claude Code.",
+      "صمّم: [المنتج]. الهدف: [فعل واحد]. الجمهور وسياق الاستخدام: [من وأين].\nالتخطيط: [الشاشة المحورية وأقسامها]. المحتوى الحقيقي: [نصوص وبيانات بحجم واقعي].\nالهوية: [ألوان وخطوط أو نظام تصميم]. الحالات: تحميل وفراغ وخطأ ونجاح، وفاتح وغامق، وهاتف أولًا.\nاعرض اتجاهين مختلفين في البنية، واشرح قراراتك ومراجعة إمكانية الوصول قبل أن أختار.",
+    ],
   ],
   en: [
     [
@@ -1602,6 +1664,21 @@ const TEMPLATES = {
       "Cowork, Code, or Chrome: plan, approval, and boundaries before execution.",
       "Task: [one goal]. Scope: [specific folder / site / files].\nDeliverable: [a checkable file or result]. Success criterion: [how do we verify?]\n1) Show your plan first and wait for my approval.\n2) Never delete, send, or pay anything without asking me.\n3) Work on trial copies; keep a backup before any bulk operation.\n4) Finish with a report of what actually changed, not what you intended.",
     ],
+    [
+      "A safe scheduled task",
+      "A recurring report that runs while you are away, without sending or deleting in your name.",
+      "Scheduled task: [report or brief]. Cadence: [day, time, timezone].\nAllowed sources: [specific connectors and files]. Output: a reviewable draft only.\nNever: send, delete, or edit originals. If a source is missing or data conflicts, say so instead of guessing.\nEach run: what changed since the previous run, with source links.",
+    ],
+    [
+      "Agent permission audit",
+      "A periodic check before forgotten permissions pile up.",
+      "Review my current permissions with me, step by step:\n1) Active connectors and their send, delete, and edit tools.\n2) Sites always allowed in the browser.\n3) Enabled skills, plugins, and MCP servers and their sources.\nFor each item: what is the risk, and what is the least permission that suffices? Then decide with me: keep, restrict, or revoke.",
+    ],
+    [
+      "Design brief and handoff",
+      "From idea to a prototype ready to hand off to Claude Code.",
+      "Design: [product]. Goal: [one action]. Audience and usage context: [who and where].\nLayout: [the pivotal screen and its sections]. Real content: [realistic text and data volume].\nIdentity: [colors and type, or a design system]. States: loading, empty, error, success; light and dark; phone first.\nShow two structurally distinct directions and explain your decisions and accessibility review before I choose.",
+    ],
   ],
 };
 const PRO_RULES = {
@@ -1617,6 +1694,10 @@ const PRO_RULES = {
     [
       "الخصوصية",
       "عمّم الأسماء والأرقام في المستندات الحساسة. كلمات المرور والمفاتيح والهويات لا تدخل أي محادثة.",
+    ],
+    [
+      "حد الاستخدام",
+      "المهام الطويلة والوكلاء والسياق الضخم تستهلك حدك أسرع. نموذج أخف للبسيط، وسياق أقل، ومراقبة من الإعدادات.",
     ],
     [
       "التحقق قبل الاعتماد",
@@ -1635,6 +1716,10 @@ const PRO_RULES = {
     [
       "Privacy",
       "Generalize names and numbers in sensitive documents. Passwords, keys, and IDs never enter any chat.",
+    ],
+    [
+      "Usage limits",
+      "Long tasks, agents, and huge context consume your limit faster. Lighter model for simple work, less context, and check Settings.",
     ],
     [
       "Verify before relying",
@@ -1763,7 +1848,7 @@ const LAB_DATA = {
     },
     cowork: {
       ar: {
-        q: "صنّف: آمن أن يصل إليه وكيل سطح المكتب أم يبقى خارج نطاقه؟",
+        q: "صنّف: آمن أن يصل إليه وكيل Cowork أم يبقى خارج نطاقه؟",
         items: [
           ["مجلد نسخ تجريبية من تقاريرك", 1],
           ["مجلد كلمات المرور والمفاتيح", 0],
@@ -1774,7 +1859,7 @@ const LAB_DATA = {
         ],
       },
       en: {
-        q: "Classify: safe for the desktop agent to reach, or keep out of scope?",
+        q: "Classify: safe for the Cowork agent to reach, or keep out of scope?",
         items: [
           ["A folder of trial copies of your reports", 1],
           ["Your passwords and keys folder", 0],
@@ -1905,6 +1990,80 @@ const LAB_DATA = {
     },
   },
 };
+/* مجموعة ثانية للمختبرات: تتبادل مع الأولى حتى لا يتكرر النشاط نفسه كل درس */
+const LAB_DATA2 = {
+  flaw: {
+    chat: {
+      ar: { q: "طلب مستخدم: «لخّص هذا التقرير واكتب بريدًا للعميل وصمّم عرضًا وترجم العقد» في رسالة واحدة، فجاءت النتائج سطحية. الخلل؟",
+        opts: ["مهام متعددة مختلفة في طلب واحد: قسّمها ورتّبها واطلب مخرجًا واحدًا في كل جولة", "التقرير طويل؛ الحل حذف نصفه", "كان يجب استخدام نموذج أسرع", "البريد والترجمة لا يجتمعان أبدًا"],
+        a: 0, why: "كل مهمة لها جمهور وصيغة ومعيار جودة مختلف. تقسيمها يجعل كل مخرج قابلًا للمراجعة والتحسين وحده." },
+      en: { q: "A user asked in one message: “Summarize this report, email the client, design a deck, and translate the contract.” Results were shallow. The flaw?",
+        opts: ["Several different tasks in one request: split, order them, and ask for one deliverable per round", "The report is long; delete half of it", "A faster model was needed", "Email and translation can never be combined"],
+        a: 0, why: "Each task has a different audience, format, and quality bar. Splitting makes every deliverable reviewable and improvable on its own." },
+    },
+    code: {
+      ar: { q: "وكيل أصلح خطأً فغيّر ١٢ ملفًا خارج نطاق المهمة ونجحت الاختبارات. التصرف الأدق؟",
+        opts: ["رفض أو تقليص الفرق لنطاق المهمة وطلب تفسير كل ملف إضافي قبل الدمج", "الدمج فورًا لأن الاختبارات نجحت", "طلب تغييرات أكثر ما دام يعمل", "حذف الاختبارات لأنها لم تمنع التوسع"],
+        a: 0, why: "نجاح الاختبارات لا يبرر توسع النطاق. فرق صغير مفهوم قابل للمراجعة والرجوع، وفرق واسع يخفي مخاطر." },
+      en: { q: "An agent fixed a bug but changed 12 files outside the task scope; tests pass. Soundest move?",
+        opts: ["Reject or shrink the diff to scope and demand a reason for every extra file before merging", "Merge immediately because tests pass", "Ask for more changes while it is at it", "Delete the tests for not preventing the sprawl"],
+        a: 0, why: "Passing tests do not justify scope sprawl. A small understood diff is reviewable and reversible; a wide one hides risk." },
+    },
+    chrome: {
+      ar: { q: "وكيل متصفح في وضع التخطي الكلي وجد نموذجًا يطلب بيانات حساسة فبدأ يملؤه. أين الخلل الأصلي؟",
+        opts: ["وضع التخطي بلا فحص لا يناسب مهام قد تصل لبيانات حساسة: الموافقة اليدوية هي الأصل هنا", "النموذج نفسه مخطئ لأنه طلب البيانات", "كان يجب إغلاق كل التبويبات الأخرى", "المتصفح يحتاج تحديثًا"],
+        a: 0, why: "التخطي الكلي يلغي الأسئلة والفحص الآلي معًا. ما له عواقب أو بيانات حساسة يبقى بموافقة يدوية ومراجعة." },
+      en: { q: "A browser agent in skip-all mode found a form asking for sensitive data and started filling it. The original flaw?",
+        opts: ["Skip-all with no screening does not suit tasks that may reach sensitive data: manual approval is the default here", "The form itself is at fault for asking", "All other tabs should have been closed", "The browser needs an update"],
+        a: 0, why: "Skip-all removes both questions and automated screening. Anything with consequences or sensitive data stays on manual approval and review." },
+    },
+  },
+  classify: {
+    chat: {
+      ar: { q: "صنّف: آمن للمشاركة في محادثة Claude أم لا؟", items: [["نص إعلان تريد تحسينه",1],["مفتاح API لمشروعك",0],["أسئلة مقابلة عمل تتدرب عليها",1],["سجل طبي كامل باسمك",0],["قائمة مهام أسبوعك بلا أسماء عملاء",1],["رمز تحقق وصل هاتفك",0]] },
+      en: { q: "Classify: safe to share in a Claude chat or not?", items: [["Ad copy you want improved",1],["Your project API key",0],["Job interview questions to practice",1],["A full medical record in your name",0],["Your weekly task list with no client names",1],["A verification code sent to your phone",0]] },
+    },
+    cowork: {
+      ar: { q: "صنّف: آمن أن يصل إليه الوكيل أم يبقى خارج نطاقه؟", items: [["مجلد مسودات تقارير للمراجعة",1],["مجلد مفاتيح SSH",0],["صور منتجات لمتجرك",1],["كشف حسابات بنكية للشركة",0],["مجلد قوالب فارغة",1],["ملفات هوية الموظفين",0]] },
+      en: { q: "Classify: safe for the agent to reach, or out of scope?", items: [["A folder of report drafts for review",1],["Your SSH keys folder",0],["Product photos for your store",1],["Company bank statements",0],["A folder of blank templates",1],["Employee ID files",0]] },
+    },
+    chrome: {
+      ar: { q: "صنّف: مهمة آمنة لوكيل المتصفح أم تبقى بيدك؟", items: [["استخراج مواعيد من صفحة فعالية",1],["تحويل مبلغ من حسابك",0],["تلخيص تعليقات منتج",1],["إنشاء حساب باسمك في موقع",0],["مقارنة مواصفات هاتفين",1],["إدخال بيانات بطاقتك للدفع",0]] },
+      en: { q: "Classify: a safe browser-agent task, or yours alone?", items: [["Extracting dates from an event page",1],["Transferring money from your account",0],["Summarizing product reviews",1],["Creating an account in your name",0],["Comparing two phone spec sheets",1],["Entering your card details to pay",0]] },
+    },
+  },
+  sort: {
+    ar: { q: "افرز مهام Cowork: منخفضة المخاطر أم عالية؟", items: [["إنشاء جدول من ملفات للقراءة فقط",1],["إرسال بريد لكل العملاء باسمك",0],["تلخيص محاضر اجتماع في ملف جديد",1],["تعديل قاعدة بيانات الإنتاج",0],["إعادة تسمية نسخ في مجلد اختبار",1],["حذف مجلد مشترك للفريق",0]] },
+    en: { q: "Sort Cowork tasks: low risk or high risk?", items: [["Building a table from read-only files",1],["Emailing all clients in your name",0],["Summarizing meeting notes into a new file",1],["Editing the production database",0],["Renaming copies in a test folder",1],["Deleting a shared team folder",0]] },
+  },
+  terminal: {
+    ar: { q: "الوكيل يدور في حلقة إصلاحات فاشلة منذ ساعة. ما التصرف الأدق؟",
+      opts: ["إيقافه، تلخيص ما جُرّب، وتقسيم المهمة أصغر بمعلومة جديدة أو جلسة نظيفة", "تركه يكمل؛ الحلقة ستنكسر وحدها", "منحه صلاحيات أوسع ليتجاوز العائق", "حذف المشروع والبدء من الصفر"],
+      a: 0, why: "الحلقة تعني سياقًا ملوثًا أو مهمة أكبر من اللازم. معلومة جديدة ومهمة أصغر وجلسة نظيفة تكسرها، لا صلاحيات أوسع." },
+    en: { q: "The agent has looped through failed fixes for an hour. Soundest move?",
+      opts: ["Stop it, summarize what was tried, and split the task smaller with new information or a clean session", "Let it continue; the loop will break itself", "Grant wider permissions to get past the obstacle", "Delete the project and start over"],
+      a: 0, why: "A loop means polluted context or an oversized task. New information, a smaller task, and a clean session break it — not wider permissions." },
+  },
+  ab: {
+    ar: { q: "نموذجا تطبيق مذاكرة: (أ) عشرون زرًا في الشاشة الأولى وكل الميزات ظاهرة. (ب) زر «ابدأ جلسة» واحد واضح وقائمة قصيرة لآخر دروسك. أيهما أفضل لمستخدم جديد؟",
+      opts: ["ب — فعل رئيسي واحد واضح يقلل التردد ويقود للهدف", "أ — إظهار كل شيء يوفر النقرات دائمًا", "متساويان؛ العدد لا يؤثر", "أ — كثرة الأزرار تعني احترافية"],
+      a: 0, why: "المستخدم الجديد يحتاج خطوة أولى واضحة. إخفاء الثانوي خلف تنقل هادئ يقلل الحمل المعرفي ويرفع الإكمال." },
+    en: { q: "Two study-app prototypes: (A) twenty buttons on the first screen, every feature visible. (B) one clear “Start session” button and a short list of recent lessons. Better for a new user?",
+      opts: ["B — one clear primary action reduces hesitation and leads to the goal", "A — showing everything always saves taps", "Equal; count does not matter", "A — many buttons signal professionalism"],
+      a: 0, why: "A new user needs one clear first step. Hiding secondary actions behind calm navigation lowers cognitive load and raises completion." },
+  },
+  order: {
+    ar: { q: "رتّب خطوات مهمة وكيل آمنة من الأولى إلى الأخيرة:", items: ["حدّد الهدف والنطاق والمخرجات","اعرض الخطة وانتظر الموافقة","نفّذ على نسخ أو نطاق صغير","راجع النتيجة والفرق بنفسك","وثّق ما نجح ووسّع النطاق"] },
+    en: { q: "Order the steps of a safe agent task, first to last:", items: ["Define goal, scope, and deliverable","Show the plan and wait for approval","Execute on copies or a small scope","Review the result and diff yourself","Document what worked and widen scope"] },
+  },
+};
+function labVariant(kind, courseId, idx) {
+  const alt = Math.floor(idx / 4) % 2 === 1;
+  const src = alt ? LAB_DATA2 : LAB_DATA;
+  if (kind === "flaw" || kind === "classify")
+    return (src[kind][courseId] || src[kind].chat || LAB_DATA[kind].chat)[S.lang];
+  return src[kind][S.lang];
+}
 const LABSTATE = {};
 function labTypeFor(course, idx) {
   const arr = LAB_TYPES[course.id];
@@ -1974,14 +2133,15 @@ function renderLab(course, idx, uid) {
       uid +
       "')\">" +
       t("generate") +
+      '</button><button class="btn sm ghost" onclick="labRevealPrompt(\'' +
+      uid +
+      "')\">" +
+      t("showAns") +
       '</button></div><div class="lab-out" id="' +
       uid +
       '-out"></div>';
   } else if (type === "flaw" || type === "terminal" || type === "ab") {
-    const d =
-      type === "flaw"
-        ? (LAB_DATA.flaw[course.id] || LAB_DATA.flaw.chat)[L]
-        : LAB_DATA[type][L];
+    const d = labVariant(type, course.id, idx);
     st.data = d;
     body =
       "<h3>" +
@@ -2022,10 +2182,7 @@ function renderLab(course, idx, uid) {
       uid +
       '-fb"></div>';
   } else if (type === "classify" || type === "sort") {
-    const d =
-      type === "sort"
-        ? LAB_DATA.sort[L]
-        : (LAB_DATA.classify[course.id] || LAB_DATA.classify.chat)[L];
+    const d = labVariant(type, course.id, idx);
     st.data = d;
     const yes =
       L === "ar"
@@ -2094,7 +2251,7 @@ function renderLab(course, idx, uid) {
       uid +
       '-fb"></div>';
   } else if (type === "order") {
-    const d = LAB_DATA.order[L];
+    const d = labVariant("order", course.id, idx);
     st.data = d;
     if (!st.order) {
       st.order = d.items.map(function (_, i) {
@@ -2194,6 +2351,10 @@ function renderLab(course, idx, uid) {
       uid +
       "')\">" +
       t("evaluate") +
+      '</button><button class="btn sm ghost" onclick="labRevealSliders(\'' +
+      uid +
+      "')\">" +
+      t("showAns") +
       "</button></div>" +
       '<div class="feedback" id="' +
       uid +
@@ -2249,6 +2410,46 @@ function labPrompt(uid) {
     "\n\n" +
     esc(tip);
   out.classList.add("show");
+}
+function labRevealPrompt(uid) {
+  const L = S.lang;
+  const ex =
+    L === "ar"
+      ? ["خبير تجربة مستخدم", "راجع شاشة حجز واقترح ٣ تحسينات", "مستخدمون أثناء القيادة، شاشة واحدة، بيانات حقيقية", "جدول: المشكلة، الأثر، الإصلاح، مرتبًا بالأولوية"]
+      : ["UX expert", "Review a booking screen and propose 3 improvements", "Users while driving, one screen, real data", "Table: problem, impact, fix, ordered by priority"];
+  ex.forEach(function (v, i) {
+    const el = document.getElementById(uid + "-f" + i);
+    if (el) el.value = v;
+  });
+  labPrompt(uid);
+  const out = document.getElementById(uid + "-out");
+  if (out)
+    out.innerHTML +=
+      "\n\n" +
+      esc(
+        L === "ar"
+          ? "لماذا هذا نموذج جيد؟ الدور يضبط زاوية النظر، والمهمة فعل واحد، والسياق يذكر الجمهور والقيود، والصيغة تجعل النتيجة قابلة للمقارنة والتنفيذ. عدّل القيم على مهمتك بدل نسخها حرفيًا."
+          : "Why is this a good model? The role sets the viewpoint, the task is one action, the context names audience and constraints, and the format makes the result comparable and actionable. Adapt the values to your task instead of copying them literally.",
+      );
+}
+function labRevealSliders(uid) {
+  [55, 55, 80, 45].forEach(function (v, i) {
+    const el = document.getElementById(uid + "-s" + i);
+    if (el) el.value = v;
+  });
+  labSliders(uid);
+  labFeedback(
+    uid,
+    true,
+    "<b>" +
+      t("showAns") +
+      "</b>" +
+      esc(
+        S.lang === "ar"
+          ? "توازن نموذجي: تباعد ٥٥ يفصل العناصر دون تفكيك البطاقة، وخط ٥٥ مقروء على الهاتف، وتباين ٨٠ واضح للنص الثانوي، واستدارة ٤٥ هادئة. ليست أرقامًا مقدسة: جرّب حولها وراقب القراءة بلمحة واحدة."
+          : "A model balance: spacing 55 separates elements without breaking the card, type 55 reads well on a phone, contrast 80 keeps secondary text clear, radius 45 stays calm. These are not sacred numbers: vary around them and check one-glance readability.",
+      ),
+  );
 }
 function labPick(uid, i) {
   const st = LABSTATE[uid];
@@ -2312,6 +2513,29 @@ function labCheckClassify(uid) {
     return;
   }
   const ok = right === st.data.items.length;
+  const yesL =
+    L === "ar"
+      ? st.type === "sort"
+        ? "منخفضة المخاطر"
+        : "آمن"
+      : st.type === "sort"
+        ? "Low risk"
+        : "Safe";
+  const noL =
+    L === "ar"
+      ? st.type === "sort"
+        ? "عالية المخاطر"
+        : "غير آمن"
+      : st.type === "sort"
+        ? "High risk"
+        : "Not safe";
+  const key =
+    "<br>" +
+    st.data.items
+      .map(function (it) {
+        return esc(it[0]) + " ← <b>" + (it[1] ? yesL : noL) + "</b>";
+      })
+      .join("<br>");
   labFeedback(
     uid,
     ok,
@@ -2326,7 +2550,8 @@ function labCheckClassify(uid) {
           : "Perfect classification. These boundaries are what make an agent both safe and useful."
         : L === "ar"
           ? "راجع العناصر المختلف عليها: القاعدة أن البيانات الحساسة والإجراءات التي لا تُعكس تبقى بيدك."
-          : "Review the disputed items: sensitive data and irreversible actions stay in your hands."),
+          : "Review the disputed items: sensitive data and irreversible actions stay in your hands.") +
+      key,
   );
 }
 function labRevealClassify(uid) {
@@ -2364,11 +2589,17 @@ function labCheckOrder(uid) {
       "</b>" +
       (ok
         ? L === "ar"
-          ? "ترتيب صحيح: هدف، سياق، مراجعة، تحقق، توثيق. هذا إيقاع العمل الاحترافي مع Claude."
-          : "Correct order: goal, context, review, verify, document. That is the professional rhythm with Claude."
+          ? "ترتيب صحيح. هذا إيقاع العمل الاحترافي مع Claude: حدّد، زوّد بالسياق، راجع، تحقق، وثّق."
+          : "Correct order. That is the professional rhythm with Claude: define, supply context, review, verify, document."
         : L === "ar"
-          ? "ليس بعد. فكّر: ماذا يجب أن يسبق توليد أي مسودة؟ وماذا يأتي بعد المراجعة قبل الاعتماد؟"
-          : "Not yet. Think: what must precede generating any draft? And what comes after review, before relying on it?"),
+          ? "ليس بعد. الترتيب الصحيح وسبب كل خطوة:"
+          : "Not yet. The correct order and why each step sits there:") +
+      "<br>" +
+      st.data.items
+        .map(function (x, i) {
+          return i + 1 + ". " + esc(x);
+        })
+        .join("<br>"),
   );
 }
 function labRevealOrder(uid) {
@@ -2478,7 +2709,8 @@ function quizFor(l) {
     txt = COURSE_TXT[l.course.id];
   const wrong = L === "ar" ? txt.wrongAr : txt.wrongEn;
   const seed = l.idx * 3 + l.course.id.length;
-  const opts = [{ text: cl[0], ok: true }];
+  const ci = cl.length ? l.idx % cl.length : 0;
+  const opts = [{ text: cl[ci], ok: true }];
   for (let i = 0; i < 3; i++)
     opts.push({ text: wrong[(seed + i * 2) % wrong.length], ok: false });
   /* خلط ثابت حسب الدرس */
@@ -2495,7 +2727,15 @@ function quizFor(l) {
     opts: order.map(function (i) {
       return opts[i];
     }),
-    why: cl.slice(1).join(L === "ar" ? "؛ " : ". ") + (L === "ar" ? "" : ""),
+    why:
+      cl
+        .filter(function (_, i) {
+          return i !== ci;
+        })
+        .join(L === "ar" ? "؛ " : ". ") +
+      (L === "ar"
+        ? " — والخيارات الأخرى فخاخ شائعة في هذا الكورس."
+        : " — the other options are common traps in this course."),
   };
 }
 const QUIZSTATE = {};
@@ -2606,6 +2846,7 @@ function quizReveal(uid) {
 
 /* ---------- التوجيه والعرض ---------- */
 let V = {
+  side: false,
   name: "home",
   course: null,
   lesson: 0,
@@ -2614,13 +2855,51 @@ let V = {
   practiceLesson: null,
   labCourse: null,
 };
+function routeHash() {
+  if (V.name === "course" && V.course) return "#/course/" + V.course;
+  if (V.name === "lesson" && V.course)
+    return "#/lesson/" + V.course + "/" + V.lesson;
+  return "#/" + V.name;
+}
+function toggleSide() {
+  V.side = !V.side;
+  document.body.classList.toggle("side-open", V.side);
+  const b = document.getElementById("menu-btn");
+  if (b) b.setAttribute("aria-expanded", V.side ? "true" : "false");
+}
 function go(name, courseId, lessonIdx) {
+  V.side = false;
+  document.body.classList.remove("side-open");
   V.name = name;
   if (courseId) V.course = courseId;
   if (lessonIdx !== undefined) V.lesson = lessonIdx;
+  const h = routeHash();
+  if (location.hash !== h) location.hash = h;
   window.scrollTo({ top: 0 });
   rerender();
 }
+function applyHash() {
+  const parts = location.hash.replace(/^#\//, "").split("/");
+  const name = parts[0] || "home";
+  if (["home", "library", "practice", "certs"].indexOf(name) > -1) {
+    V.name = name;
+  } else if (
+    (name === "course" || name === "lesson") &&
+    COURSES.some(function (c) {
+      return c.id === parts[1];
+    })
+  ) {
+    V.name = name;
+    V.course = parts[1];
+    if (name === "lesson") V.lesson = Math.max(0, parseInt(parts[2], 10) || 0);
+  } else {
+    V.name = "home";
+  }
+  rerender();
+}
+window.addEventListener("hashchange", function () {
+  if (location.hash !== routeHash()) applyHash();
+});
 function rerender() {
   renderChrome();
   renderView();
@@ -2712,6 +2991,15 @@ function renderChrome() {
     t("savedNote") +
     "</div>";
   document.getElementById("topbar").innerHTML =
+    '<button class="iconbtn" id="menu-btn" onclick="toggleSide()" aria-expanded="' +
+    (V.side ? "true" : "false") +
+    '" aria-label="' +
+    esc(V.side ? t("closeMenu") : t("menu")) +
+    '" title="' +
+    esc(t("menu")) +
+    '">' +
+    I.menu +
+    "</button>" +
     '<div class="searchbox">' +
     I.search +
     '<input id="search-input" value="' +
@@ -2968,6 +3256,32 @@ function viewHome() {
         ": " +
         esc(cTitle(c)) +
         "</button></article>"
+      );
+    }).join("") +
+    "</div>";
+  h +=
+    '<div class="sec-head"><h2>' +
+    t("pickH") +
+    "</h2><p>" +
+    t("pickP") +
+    '</p></div><div class="pick">' +
+    COURSES.map(function (c) {
+      const row = F.pick[c.id];
+      return (
+        "<button class=\"pick-row\" onclick=\"go('course','" +
+        c.id +
+        "')\"><span class=\"pn\">" +
+        I[c.icon] +
+        esc(cTitle(c)) +
+        '</span><span class="pl"><b>' +
+        t("useL") +
+        ":</b> " +
+        esc(row[0]) +
+        '</span><span class="pl"><b>' +
+        t("limitL") +
+        ":</b> " +
+        esc(row[1]) +
+        "</span></button>"
       );
     }).join("") +
     "</div>";
@@ -3303,14 +3617,145 @@ function viewCourse(c) {
   });
   return h;
 }
+
+/* ---------- مثال مرسوم: شاشة واقعية لكل سطح + تعليقات من نقاط الدرس ---------- */
+/* مشهد قصير لكل وحدة: سياق ملموس، والتعليقات المرقمة هي نقاط الدرس نفسه */
+const SCENES = {
+  chat: [
+    ["طالب جامعي يطلب مساعدة في واجب، ويريد إجابة تناسب مستواه لا شرحًا عامًا.","A student asks for homework help and wants an answer at their level, not a generic lecture."],
+    ["موظف عنده تقرير طويل وجدول مبيعات، ويحتاج خلاصة يقرر بها اليوم.","An employee has a long report and a sales table and needs a summary to decide today."],
+    ["كاتب عنده مسودة خام ورسالة صعبة لعميل، ويريد نصًا بصوته هو.","A writer has a rough draft and a hard client email, and wants text in their own voice."],
+    ["باحث قرأ ادعاءً مثيرًا ويريد أن يعرف: هل يصدقه؟","A researcher read a striking claim and wants to know: should they believe it?"],
+    ["صاحب مشروع صغير يكرر المهام نفسها كل أسبوع ويريد سياقًا ثابتًا.","A small-business owner repeats the same tasks weekly and wants standing context."],
+    ["يوم مزدحم: اجتماعات ومهام وملاحظات متناثرة تحتاج ترتيبًا وخصوصية.","A busy day: meetings, tasks, and scattered notes that need order — and privacy."],
+    ["مهمة مركبة لا تنجح بطلب واحد سريع، فتحتاج بنية وتفكيرًا أعمق.","A complex task that one quick request cannot carry; it needs structure and deeper thinking."],
+    ["تجميع كل ما تعلمته في مساعد واحد تختبره على عملك الحقيقي.","Bringing everything together into one assistant you test on your real work."],
+  ],
+  cowork: [
+    ["عندك مهمة متعددة الخطوات وتريد من ينفذها ويراجعها معك خطوة خطوة.","You have a multi-step task and want it executed with you reviewing each step."],
+    ["مجلد مليء بملفات مبعثرة وتقارير متفرقة تحتاج تنظيمًا آمنًا.","A folder full of scattered files and reports that need safe organizing."],
+    ["عمل يتكرر كل أسبوع: تقرير وتلخيص وتنظيف، وتريد أتمتته بحذر.","Weekly recurring work — a report, a summary, a cleanup — to automate carefully."],
+    ["فريق يشاركك العمل، وبيانات حساسة يجب أن تبقى خارج النطاق.","A team shares the work, and sensitive data must stay out of scope."],
+    ["أسبوع عمل كامل تختبر فيه الأتمتة بلا أن تفقد السيطرة.","A full work week to test automation without losing control."],
+  ],
+  code: [
+    ["مشروع برمجي أمامك لأول مرة، ووكيل يقرأه معك قبل أن يلمس أي ملف.","A codebase in front of you for the first time; an agent reads it with you before touching a file."],
+    ["مهمة برمجية محددة تريد وصفها بدقة حتى لا يخمّن الوكيل.","A specific coding task you describe precisely so the agent does not guess."],
+    ["إعدادات تجعل الوكيل يلتزم بقواعد مشروعك في كل جلسة.","Settings that make the agent follow your project rules every session."],
+    ["ميزة جديدة من الفكرة إلى النشر، بشروط أمان ومراجعة.","A new feature from idea to release, with safety and review conditions."],
+    ["كود يعمل اليوم وتريد أن يبقى آمنًا وصحيحًا غدًا.","Code that works today and must stay safe and correct tomorrow."],
+    ["فريق يراجع ويدمج كودًا كتبه وكيل، والمسؤولية بشرية.","A team reviews and merges agent-written code; responsibility stays human."],
+    ["من المحرر وGitHub إلى بناء وكيلك الخاص بواجهة برمجية.","From the editor and GitHub to building your own agent via an API."],
+    ["عمل مهني سريع الإيقاع: وقت وتكلفة وحدود استخدام.","Fast professional work: time, cost, and usage limits."],
+    ["مشروع تطبيقي كامل تختار نطاقه وتتحمل مراجعته.","A complete applied project whose scope you choose and whose review you own."],
+  ],
+  design: [
+    ["فكرة تطبيق في رأسك، وتريد موجزًا يفهمه Claude من أول مرة.","An app idea in your head; you want a brief Claude understands first time."],
+    ["شاشة أولى على اللوحة، وتكرارات تقرّبها من الاستخدام الحقيقي.","A first screen on the canvas, iterated toward real use."],
+    ["ألوان ومكونات تتكرر في كل شاشة وتحتاج نظامًا واحدًا.","Colors and components repeating on every screen, needing one system."],
+    ["نموذج جاهز تريد مشاركته أو تسليمه ليُبنى كودًا حقيقيًا.","A finished prototype to share or hand off into real code."],
+    ["عملك التصميمي يتحول إلى قصة مقنعة في معرض أعمالك.","Your design work becomes a convincing story in your portfolio."],
+    ["تطبيق كامل من موجز مكتوب إلى نموذج يختبره مستخدم حقيقي.","A full app from a written brief to a prototype a real user tests."],
+  ],
+  chrome: [
+    ["صفحة مفتوحة أمامك ووكيل يراها وينقر فيها بموافقتك.","An open page in front of you; an agent sees it and clicks with your approval."],
+    ["مهام متصفح يومية: تلخيص ونماذج ومقارنة أسعار بحدود واضحة.","Daily browser tasks: summaries, forms, and price comparisons with clear limits."],
+    ["بحث وبيانات من مواقع عدة تريدها موثقة لا ملخصة فقط.","Research and data from several sites, documented — not just summarized."],
+    ["صفحة خبيثة قد تخاطب وكيلك من وراء ظهرك.","A malicious page may address your agent behind your back."],
+    ["سير عمل بحثي يومي بقواعد أمان مكتوبة تلتزم بها.","A daily research workflow with written safety rules you follow."],
+  ],
+};
+function sceneFor(c, l) {
+  const arr = SCENES[c.id] || [];
+  const pair = arr[l.unitIdx] || arr[0] || ["", ""];
+  return S.lang === "ar" ? pair[0] : pair[1];
+}
+/* رسم شاشة لكل سطح بعناصر واجهة حقيقية الشكل: نوافذ وأزرار وملفات وتبويبات */
+function drawnScreen(c, l) {
+  const ar = S.lang === "ar";
+  const title = esc(lTitle(l));
+  const dots = '<span class="win-dots"><i></i><i></i><i></i></span>';
+  if (c.id === "chat")
+    return '<div class="draw win"><div class="win-bar">' + dots + '<span class="win-title">Claude Chat</span><span class="pin">1</span></div>' +
+      '<div class="chat-body"><div class="bubble me">' + title + '</div>' +
+      '<div class="bubble ai"><span class="skl w80"></span><span class="skl w60"></span><span class="skl w70"></span></div>' +
+      '<div class="chips"><span class="chip">📎 ' + (ar ? "ملف مرفق" : "attachment") + '</span><span class="chip">' + (ar ? "بحث" : "search") + '</span><span class="pin">2</span></div></div>' +
+      '<div class="chat-input"><span>' + (ar ? "اكتب طلبك هنا…" : "Type your request…") + '</span><b>↑</b><span class="pin">3</span></div></div>';
+  if (c.id === "cowork")
+    return '<div class="draw win"><div class="win-bar">' + dots + '<span class="win-title">Claude Cowork</span><span class="pin">1</span></div>' +
+      '<div class="cow-body"><div class="cow-side"><span class="folder on">📁 ' + (ar ? "مجلد العمل" : "Work folder") + '</span><span class="folder">📁 ' + (ar ? "أرشيف" : "Archive") + '</span><span class="folder lock">🔒 ' + (ar ? "خارج النطاق" : "Out of scope") + '</span></div>' +
+      '<div class="cow-main"><div class="file-row"><span>📄 ' + title + '</span><em>✓</em></div><div class="file-row"><span>📊 ' + (ar ? "تقرير.xlsx" : "report.xlsx") + '</span><em>✓</em></div>' +
+      '<div class="prog"><i style="width:65%"></i></div><span class="pin">2</span>' +
+      '<div class="approve"><span class="ap-btn ap-ok">' + (ar ? "موافقة" : "Approve") + '</span><span class="ap-btn ap-no">' + (ar ? "مراجعة" : "Review") + '</span><span class="pin">3</span></div></div></div></div>';
+  if (c.id === "code")
+    return '<div class="draw win term-win"><div class="win-bar">' + dots + '<span class="win-title">Claude Code</span><span class="pin">1</span></div>' +
+      '<div class="code-body"><div class="tree"><span>▾ src</span><span class="on">app.js</span><span>style.css</span><span>test.js</span></div>' +
+      '<div class="editor"><div class="diff del">− ' + (ar ? "سلوك قديم" : "old behavior") + '</div><div class="diff add">+ ' + title + '</div>' +
+      '<div class="codeline"><i class="kw"></i><i class="fn"></i><i class="st"></i></div><div class="codeline indent"><i class="fn"></i><i class="st"></i></div><span class="pin">2</span></div></div>' +
+      '<div class="term-strip"><span>$ npm test</span><b>✓ ' + (ar ? "الاختبارات ناجحة — راجع الفرق" : "tests pass — read the diff") + '</b><span class="pin">3</span></div></div>';
+  if (c.id === "design")
+    return '<div class="draw win"><div class="win-bar">' + dots + '<span class="win-title">Claude Design</span><span class="pin">1</span></div>' +
+      '<div class="des-body"><div class="canvas"><div class="phone"><div class="ph-head"></div><div class="ph-title">' + title + '</div><div class="ph-card"></div><div class="ph-card short"></div><div class="ph-btn">' + (ar ? "ابدأ" : "Start") + '</div></div><span class="pin">2</span></div>' +
+      '<div class="layers"><span>' + (ar ? "الطبقات" : "Layers") + '</span><span class="on">▭ ' + (ar ? "بطاقة" : "Card") + '</span><span>▭ ' + (ar ? "زر رئيسي" : "Primary button") + '</span><span class="swatches"><i class="sw1"></i><i class="sw2"></i><i class="sw3"></i></span><span class="pin">3</span></div></div></div>';
+  return '<div class="draw win"><div class="tabs"><span class="tab on">' + title + '</span><span class="tab">' + (ar ? "تبويب آخر" : "Another tab") + '</span><span class="pin">1</span></div>' +
+    '<div class="addr"><span>🔒</span><span class="url">example.com/page</span></div>' +
+    '<div class="chr-body"><div class="page"><span class="skl w70 dark"></span><span class="skl w90"></span><span class="skl w60"></span><span class="page-btn">' + (ar ? "إرسال" : "Submit") + '</span></div>' +
+    '<div class="sidepanel"><b>Claude in Chrome</b><span>✓ ' + (ar ? "قرأت الصفحة" : "Read the page") + '</span><span>⏸ ' + (ar ? "بانتظار موافقتك" : "Waiting for your approval") + '</span><span class="pin">2</span>' +
+    '<div class="approve"><span class="ap-btn ap-ok">' + (ar ? "اسمح مرة" : "Allow once") + '</span><span class="ap-btn ap-no">' + (ar ? "ارفض" : "Deny") + '</span><span class="pin">3</span></div></div></div></div>';
+}
+function lessonVisual(c, l, cl) {
+  return '<section class="visual"><div class="p-kicker">' + I.flask + " " + t("example") + '</div>' +
+    '<p class="scene"><b>' + t("scene") + ":</b> " + esc(sceneFor(c, l)) + "</p>" +
+    drawnScreen(c, l) +
+    '<ol class="pins">' + cl.map(function (x, i) {
+      return '<li><span class="pin">' + (i + 1) + "</span><span>" + esc(x) + "</span></li>";
+    }).join("") + "</ol>" +
+    '<p class="drawn-note">' + t("drawnNote") + "</p></section>";
+}
+/* مهمة الدرس الوحيدة: قرار بين شاشتين، داخل الموقع مع تغذية راجعة وإظهار إجابة */
+function decisionFor(l) {
+  const L = S.lang, cl = clauses(l), txt = COURSE_TXT[l.course.id];
+  const wrong = L === "ar" ? txt.wrongAr : txt.wrongEn;
+  const ci = cl.length ? l.idx % cl.length : 0;
+  const trap = wrong[(l.idx * 3 + l.course.id.length) % wrong.length];
+  const rightFirst = (l.idx + l.course.id.length) % 2 === 0;
+  const opts = rightFirst
+    ? [{ text: cl[ci], ok: true }, { text: trap, ok: false }]
+    : [{ text: trap, ok: false }, { text: cl[ci], ok: true }];
+  return {
+    q: t("decideQ"),
+    opts: opts,
+    why: cl.filter(function (_, i) { return i !== ci; }).join(L === "ar" ? "؛ " : ". ") +
+      (L === "ar" ? " — أما الشاشة الأخرى فهي الفخ الشائع في هذا الكورس." : " — the other screen is the common trap in this course."),
+  };
+}
+function renderDecision(l, uid) {
+  const q = decisionFor(l);
+  QUIZSTATE[uid] = { l: l, q: q, sel: -1 };
+  return '<section class="panel"><div class="p-kicker">' + I.target + " " + t("decide") + " — " + t("task") + "</div>" +
+    '<p class="q">' + esc(q.q) + '</p><div class="decide-grid">' +
+    q.opts.map(function (o, i) {
+      return '<button class="opt screen-opt" id="' + uid + "-o" + i + '" onclick="quizPick(\'' + uid + "'," + i + ')">' +
+        '<span class="screen-bar"><span class="win-dots"><i></i><i></i><i></i></span><b>' + t("screen") + " " + (S.lang === "ar" ? "أب"[i] : "AB"[i]) + "</b></span>" +
+        "<span>" + esc(o.text) + "</span></button>";
+    }).join("") + "</div>" +
+    '<div class="panel-actions"><button class="btn sm" onclick="quizCheck(\'' + uid + '\')">' + t("check") + "</button>" +
+    '<button class="btn sm ghost" onclick="quizReveal(\'' + uid + '\')">' + t("showAns") + "</button></div>" +
+    '<div class="feedback" id="' + uid + '-fb"></div></section>';
+}
+
 function viewLesson(c, idx) {
   const l = c.lessons[idx],
     cl = clauses(l),
-    txt = COURSE_TXT[c.id],
     L = S.lang;
-  const mistake = (L === "ar" ? txt.mistakesAr : txt.mistakesEn)[idx % 4];
-  const prompt = (L === "ar" ? txt.promptAr : txt.promptEn)(l);
   const done = !!S.done[l.id];
+  const outcome = l.project
+    ? (L === "ar"
+        ? "سوف تستطيع أن تبدأ «" + l.ar + "» بخطوة أولى صغيرة، وأن تراجع نتيجتها قبل الخطوة التالية."
+        : "You will be able to start “" + l.en + "” with one small first step and review its result before the next.")
+    : (L === "ar"
+        ? "سوف تستطيع أن تطبّق «" + l.ar + "» على مهمة صغيرة واحدة، وأن تتحقق من النتيجة قبل اعتمادها."
+        : "You will be able to apply “" + l.en + "” to one small task and check the result before relying on it.");
   let h =
     '<div class="crumb"><button onclick="go(\'library\')">' +
     t("backLib") +
@@ -3339,56 +3784,9 @@ function viewLesson(c, idx) {
     esc(lTitle(l)) +
     '</h1><div class="en-name">' +
     esc(lAlt(l)) +
-    "</div></div>" +
-    '<div class="prose"><h3>' +
-    t("keyPoints") +
-    "</h3><ul>" +
-    cl
-      .map(function (x) {
-        return "<li>" + esc(x) + "</li>";
-      })
-      .join("") +
-    "</ul></div>" +
-    '<div class="prose"><h3>' +
-    t("example") +
-    "</h3></div>" +
-    '<div class="prompt-box"><div class="pb-head"><span>Claude</span><button class="copybtn" onclick="copyText(this)" data-text="' +
-    esc(prompt) +
-    '">' +
-    t("copy") +
-    "</button></div>" +
-    '<div class="pb-text">' +
-    esc(prompt) +
-    "</div></div>" +
-    '<div class="task-check"><input type="checkbox" id="task-' +
-    l.id +
-    '" ' +
-    (S.task[l.id] ? "checked" : "") +
-    " onchange=\"toggleTask('" +
-    l.id +
-    "',this.checked)\">" +
-    '<label for="task-' +
-    l.id +
-    '"><b>' +
-    t("task") +
-    "</b>" +
-    (L === "ar"
-      ? "طبّق «" +
-        esc(l.ar) +
-        "» على مهمة حقيقية واحدة من عملك أو دراستك، وقارن النتيجة بما كنت ستحصل عليه قبل الدرس."
-      : "Apply “" +
-        esc(l.en) +
-        "” to one real task from your work or studies, and compare the result with what you would have gotten before this lesson.") +
-    '<br><span style="color:var(--ink2)">' +
-    t("taskDone") +
-    "</span></label></div>" +
-    '<div class="callout mistake"><h4>' +
-    t("mistake") +
-    "</h4><p>" +
-    esc(mistake) +
-    "</p></div>" +
-    renderQuiz(l, "q-" + l.id) +
-    renderLab(c, idx, "lab-" + l.id) +
+    '</div><p class="outcome">' + esc(outcome) + "</p></div>" +
+    lessonVisual(c, l, cl) +
+    renderDecision(l, "q-" + l.id) +
     '<div class="complete-bar">' +
     (done
       ? '<button class="btn ghost" onclick="toggleDone(\'' +
@@ -3413,7 +3811,7 @@ function viewLesson(c, idx) {
         c.id +
         "'," +
         (idx - 1) +
-        ')">' +
+        ')\">' +
         t("prev") +
         "</button>"
       : "") +
@@ -3422,7 +3820,7 @@ function viewLesson(c, idx) {
         c.id +
         "'," +
         (idx + 1) +
-        ')">' +
+        ')\">' +
         t("next") +
         "</button>"
       : "<button class=\"btn ghost sm\" onclick=\"go('course','" +
@@ -3773,27 +4171,39 @@ function downloadCert(courseId) {
     URL.revokeObjectURL(a.href);
   }, 2000);
 }
+function normSearch(s) {
+  return String(s)
+    .toLowerCase()
+    .replace(/[\u064B-\u0652\u0640]/g, "")
+    .replace(/[إأآ]/g, "ا")
+    .replace(/ة/g, "ه")
+    .replace(/ى/g, "ي")
+    .replace(/ؤ/g, "و")
+    .replace(/ئ/g, "ي");
+}
 function viewSearch() {
-  const q = V.query.trim().toLowerCase();
+  const q = normSearch(V.query.trim());
   const hits = [];
   COURSES.forEach(function (c) {
     c.lessons.forEach(function (l) {
       if (
-        (
+        normSearch(
           l.ar +
-          " " +
-          l.en +
-          " " +
-          c.ar +
-          " " +
-          c.en +
-          " " +
-          l.unit.ar +
-          " " +
-          l.unit.en
-        )
-          .toLowerCase()
-          .indexOf(q) > -1
+            " " +
+            l.en +
+            " " +
+            c.ar +
+            " " +
+            c.en +
+            " " +
+            l.unit.ar +
+            " " +
+            l.unit.en +
+            " " +
+            l.focusAr +
+            " " +
+            l.focusEn,
+        ).indexOf(q) > -1
       )
         hits.push(l);
     });
@@ -3873,4 +4283,4 @@ function renderView() {
   else if (V.name === "search") h = viewSearch();
   app.innerHTML = h;
 }
-rerender();
+applyHash();
